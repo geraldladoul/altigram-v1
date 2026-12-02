@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+work/
+livraison/
+private/config.php
+private/**/config.php
+private/**/rate-limit/
+private/state/

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<rect width="512" height="512" rx="108" fill="#061B20"/>
+<svg x="45" y="102" width="420" height="300" viewBox="0 0 320 206">
+      <defs><linearGradient id="thermal" x1="0%" y1="75%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#00C2F2"/><stop offset="25%" stop-color="#00C2F2"/>
+      <stop offset="47%" stop-color="#D4F27F"/><stop offset="60%" stop-color="#F1D54D"/>
+      <stop offset="77%" stop-color="#FF8A3D"/><stop offset="96%" stop-color="#FF383B"/>
+      <stop offset="100%" stop-color="#FF383B"/></linearGradient></defs>
+      <g transform="translate(0,15)">
+         <path d="M78 166 L162 61 L248 166" stroke="url(#thermal)" stroke-width="6" fill="none" stroke-linejoin="miter" stroke-linecap="square"/>
+         <path d="M18 166 L116 45 L214 166" stroke="#B7E5D6" stroke-width="13" fill="none" stroke-linejoin="miter" stroke-linecap="square"/>
+         <circle cx="162" cy="61" r="8" fill="#D4F27F" />
+         </g>
+    </svg></svg>

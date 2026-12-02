@@ -1,0 +1,25 @@
+{
+  "brand": "ALTIGRAM",
+  "version": "1.0",
+  "date": "2026-10-17",
+  "palette": {
+    "basalte": "#0F2A2E",
+    "nuit": "#061B20",
+    "mineral": "#E8ECE7",
+    "menthe": "#B7E5D6",
+    "cyan": "#00C2F2",
+    "jaune": "#D4F27F",
+    "orange": "#FF8A3D",
+    "rouge": "#FF383B",
+    "blanc": "#FFFFFF",
+    "texte": "#142E33"
+  },
+  "thermal_gradient": [
+    "#00C2F2",
+    "#D4F27F",
+    "#F1D54D",
+    "#FF8A3D",
+    "#FF383B"
+  ],
+  "usage": "Dégradé réservé au tracé secondaire du symbole et aux visualisations de données."
+}

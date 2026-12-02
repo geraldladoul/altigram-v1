@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -29 920 416" role="img" aria-label="ALTIGRAM - Imagerie et données terrain">
+      <defs><linearGradient id="thermal" x1="0%" y1="75%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#00C2F2"/><stop offset="25%" stop-color="#00C2F2"/>
+      <stop offset="47%" stop-color="#D4F27F"/><stop offset="60%" stop-color="#F1D54D"/>
+      <stop offset="77%" stop-color="#FF8A3D"/><stop offset="96%" stop-color="#FF383B"/>
+      <stop offset="100%" stop-color="#FF383B"/></linearGradient></defs>
+      <g transform="translate(327,0)">
+         <path d="M78 160 L162 56 L248 160" stroke="#0F2A2E" stroke-width="5" fill="none" stroke-linejoin="miter" stroke-linecap="square"/>
+         <path d="M18 160 L116 39 L214 160" stroke="#0F2A2E" stroke-width="11" fill="none" stroke-linejoin="miter" stroke-linecap="square"/>
+         <circle cx="162" cy="56" r="8" fill="#0F2A2E"/>
+         </g>
+         <text x="460" y="273" text-anchor="middle" fill="#0F2A2E" font-family="Inter, Arial, sans-serif" font-weight="300" font-size="75" letter-spacing="18" dx="9">ALTIGRAM</text>
+         <text x="460" y="323" text-anchor="middle" fill="#0F2A2E" font-family="Inter, Arial, sans-serif" font-weight="400" font-size="19" letter-spacing="6.5" textLength="538" lengthAdjust="spacing">IMAGERIE &amp; DONNÉES TERRAIN</text>
+         
+    </svg>

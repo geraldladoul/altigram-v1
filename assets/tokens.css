@@ -1,0 +1,10 @@
+/* ALTIGRAM — brand tokens V1.0 — 17/10/2026 */
+:root {
+  --alt-basalte:#0F2A2E; --alt-nuit:#061B20; --alt-mineral:#E8ECE7;
+  --alt-menthe:#B7E5D6; --alt-cyan:#00C2F2; --alt-jaune:#D4F27F;
+  --alt-orange:#FF8A3D; --alt-rouge:#FF383B;
+  --alt-texte:#142E33; --alt-blanc:#FFFFFF;
+  --alt-thermal:linear-gradient(115deg,#00C2F2 0%,#00C2F2 25%,#D4F27F 47%,#F1D54D 60%,#FF8A3D 77%,#FF383B 100%);
+  --alt-radius:10px;
+  --alt-font:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+}

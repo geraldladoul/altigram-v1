@@ -1,0 +1,120 @@
+.worldmap {
+  margin-block: clamp(2.5rem, 6vw, 6rem);
+}
+.worldmap-figure {
+  margin: 1.5rem 0 0;
+  background: #0f2a2e;
+  color: #e8ece7;
+  border-radius: .5rem;
+  overflow: hidden;
+}
+.worldmap-plot {
+  position: relative;
+  isolation: isolate;
+}
+.worldmap-plot img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.worldmap .worldmap-pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: clamp(12px, 1.7vw, 23px);
+  height: clamp(12px, 1.7vw, 23px);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  margin: 0;
+}
+.worldmap-pin::after {
+  content: "";
+  width: clamp(5px, .75vw, 10px);
+  height: clamp(5px, .75vw, 10px);
+  border-radius: 50%;
+  background: #b7e5d6;
+  border: 1px solid #061b20;
+}
+.worldmap-pin.is-active { z-index: 1 }
+.worldmap-pin.is-active::after {
+  background: #fff;
+  outline: 1px solid #b7e5d6;
+  outline-offset: 3px;
+}
+.worldmap .worldmap-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: .3rem 1rem;
+  margin: 0;
+  padding: .8rem 1rem;
+  color: #e8ece7;
+  background: #061b20;
+  font-size: .875rem;
+}
+.worldmap-place {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #b7e5d6;
+}
+.worldmap .worldmap-choices {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  min-width: 0;
+  border: none;
+}
+.worldmap-choices legend { padding: 0 }
+.worldmap-choices ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  padding: 0;
+  list-style: none;
+  margin: .7rem 0;
+}
+.worldmap-choices li {
+  position: relative;
+  margin: 0;
+  list-style: none;
+}
+.worldmap-choices li::marker { content: "" }
+.worldmap-choices input {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  overflow: hidden;
+}
+.worldmap-choices label {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: .4rem .8rem;
+  background: #e8ece7;
+  border: 1px solid #9cadab;
+  border-radius: .25rem;
+  color: #142e33;
+  font-size: 1rem;
+  cursor: pointer;
+}
+.worldmap-choices input:checked + label {
+  color: #fff;
+  background: #0f2a2e;
+  border-color: #0f2a2e;
+}
+.worldmap-choices input:focus-visible + label {
+  outline: 3px solid #3d8176;
+  outline-offset: 2px;
+}
+.worldmap .worldmap-note {
+  font-size: .9375rem;
+  line-height: 1.5;
+  margin-top: .5rem;
+}

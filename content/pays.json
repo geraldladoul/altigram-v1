@@ -1,0 +1,94 @@
+[
+  {
+    "name": "France",
+    "region": "Europe",
+    "code": "FRA",
+    "x": 456.4,
+    "y": 95.8
+  },
+  {
+    "name": "Espagne",
+    "region": "Europe",
+    "code": "ESP",
+    "x": 441.3,
+    "y": 112.3
+  },
+  {
+    "name": "Corée",
+    "region": "Asie"
+  },
+  {
+    "name": "Géorgie",
+    "region": "Caucase",
+    "code": "GEO",
+    "x": 559.3,
+    "y": 107.8
+  },
+  {
+    "name": "Sénégal",
+    "region": "Afrique",
+    "code": "SEN",
+    "x": 413.1,
+    "y": 174.7
+  },
+  {
+    "name": "Nigéria",
+    "region": "Afrique",
+    "code": "NGA",
+    "x": 468.8,
+    "y": 188.9
+  },
+  {
+    "name": "Congo",
+    "region": "Afrique"
+  },
+  {
+    "name": "Mexique",
+    "region": "Amérique du Nord",
+    "code": "MEX",
+    "x": 194.3,
+    "y": 152.7
+  },
+  {
+    "name": "Brésil",
+    "region": "Amérique du Sud",
+    "code": "BRA",
+    "x": 326.1,
+    "y": 242.7
+  },
+  {
+    "name": "Argentine",
+    "region": "Amérique du Sud",
+    "code": "ARG",
+    "x": 289.6,
+    "y": 296.3
+  },
+  {
+    "name": "Chili",
+    "region": "Amérique du Sud",
+    "code": "CHL",
+    "x": 269.2,
+    "y": 307.9
+  },
+  {
+    "name": "Colombie",
+    "region": "Amérique du Sud",
+    "code": "COL",
+    "x": 267.1,
+    "y": 204.1
+  },
+  {
+    "name": "Équateur",
+    "region": "Amérique du Sud",
+    "code": "ECU",
+    "x": 254.5,
+    "y": 215.6
+  },
+  {
+    "name": "Costa Rica",
+    "region": "Amérique centrale",
+    "code": "CRI",
+    "x": 239.8,
+    "y": 187.3
+  }
+]

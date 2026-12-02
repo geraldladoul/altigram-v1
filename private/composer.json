@@ -1,0 +1,14 @@
+{
+  "name": "altigram/contact",
+  "description": "Relais de contact SMTP Altigram",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-ctype": "*",
+    "ext-filter": "*",
+    "ext-hash": "*",
+    "ext-json": "*",
+    "ext-openssl": "*",
+    "phpmailer/phpmailer": "7.3.0"
+  }
+}

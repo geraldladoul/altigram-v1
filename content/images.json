@@ -1,0 +1,178 @@
+{
+  "toiture": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": ""
+  },
+  "station": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": "Perspective sur étude · Station et drone de catégorie correspondante"
+  },
+  "toiture-thermique": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": "Illustration de mission thermique · Couverture et nacelle orientée vers la toiture"
+  },
+  "hero": {
+    "mobile": [
+      768,
+      594
+    ],
+    "large": [
+      1536,
+      1024
+    ],
+    "alt": ""
+  },
+  "panorama-chantier": {
+    "mobile": [
+      440,
+      194
+    ],
+    "large": [
+      764,
+      337
+    ],
+    "alt": "Extrait panoramique illustratif du chantier"
+  },
+  "detail-toiture": {
+    "mobile": [
+      440,
+      195
+    ],
+    "large": [
+      764,
+      338
+    ],
+    "alt": "Exemple de détail photographique de couverture"
+  },
+  "cadre-revelation": {
+    "mobile": [
+      440,
+      195
+    ],
+    "large": [
+      764,
+      338
+    ],
+    "alt": "Révélation progressive du lieu · Exemple cinéma"
+  },
+  "releve": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": ""
+  },
+  "chantier": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": ""
+  },
+  "environnement": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": "Illustration de mission · Observation de milieux agricoles et naturels"
+  },
+  "thermo": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": ""
+  },
+  "cadre-suivi": {
+    "mobile": [
+      440,
+      194
+    ],
+    "large": [
+      764,
+      337
+    ],
+    "alt": "Cadre de suivi d’un sujet · Exemple cinéma"
+  },
+  "cadre-paysage": {
+    "mobile": [
+      440,
+      194
+    ],
+    "large": [
+      764,
+      337
+    ],
+    "alt": "Cadre large de paysage · Exemple cinéma"
+  },
+  "cinema": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": ""
+  },
+  "stock": {
+    "mobile": [
+      560,
+      278
+    ],
+    "large": [
+      1024,
+      508
+    ],
+    "alt": ""
+  },
+  "visible-pv": {
+    "mobile": [
+      440,
+      194
+    ],
+    "large": [
+      764,
+      337
+    ],
+    "alt": "Exemple de vue visible d’une installation photovoltaïque"
+  }
+}
