@@ -4,91 +4,169 @@
     "region": "Europe",
     "code": "FRA",
     "x": 456.4,
-    "y": 95.8
+    "y": 95.8,
+    "label": [
+      449,
+      73,
+      "end"
+    ]
   },
   {
     "name": "Espagne",
     "region": "Europe",
     "code": "ESP",
     "x": 441.3,
-    "y": 112.3
+    "y": 112.3,
+    "label": [
+      423,
+      127,
+      "end"
+    ]
   },
   {
-    "name": "Corée",
-    "region": "Asie"
+    "name": "Corée du Sud",
+    "region": "Asie",
+    "code": "KOR",
+    "x": 770.3,
+    "y": 121.5,
+    "label": [
+      788,
+      104,
+      "start"
+    ]
   },
   {
     "name": "Géorgie",
     "region": "Caucase",
     "code": "GEO",
     "x": 559.3,
-    "y": 107.8
+    "y": 107.8,
+    "label": [
+      574,
+      90,
+      "start"
+    ]
   },
   {
     "name": "Sénégal",
     "region": "Afrique",
     "code": "SEN",
     "x": 413.1,
-    "y": 174.7
+    "y": 174.7,
+    "label": [
+      399,
+      161,
+      "end"
+    ]
   },
   {
     "name": "Nigéria",
     "region": "Afrique",
     "code": "NGA",
     "x": 468.8,
-    "y": 188.9
+    "y": 188.9,
+    "label": [
+      482,
+      174,
+      "start"
+    ]
   },
   {
-    "name": "Congo",
-    "region": "Afrique"
+    "name": "République démocratique du Congo",
+    "region": "Afrique",
+    "code": "COD",
+    "map_name": "RD Congo",
+    "x": 508.6,
+    "y": 217.1,
+    "label": [
+      531,
+      230,
+      "start"
+    ],
+    "display_name": "République démocratique du Congo (Congo-Kinshasa)"
   },
   {
     "name": "Mexique",
     "region": "Amérique du Nord",
     "code": "MEX",
     "x": 194.3,
-    "y": 152.7
+    "y": 152.7,
+    "label": [
+      177,
+      134,
+      "end"
+    ]
   },
   {
     "name": "Brésil",
     "region": "Amérique du Sud",
     "code": "BRA",
     "x": 326.1,
-    "y": 242.7
+    "y": 242.7,
+    "label": [
+      345,
+      252,
+      "start"
+    ]
   },
   {
     "name": "Argentine",
     "region": "Amérique du Sud",
     "code": "ARG",
     "x": 289.6,
-    "y": 296.3
+    "y": 296.3,
+    "label": [
+      309,
+      291,
+      "start"
+    ]
   },
   {
     "name": "Chili",
     "region": "Amérique du Sud",
     "code": "CHL",
     "x": 269.2,
-    "y": 307.9
+    "y": 307.9,
+    "label": [
+      249,
+      326,
+      "end"
+    ]
   },
   {
     "name": "Colombie",
     "region": "Amérique du Sud",
     "code": "COL",
     "x": 267.1,
-    "y": 204.1
+    "y": 204.1,
+    "label": [
+      283,
+      191,
+      "start"
+    ]
   },
   {
     "name": "Équateur",
     "region": "Amérique du Sud",
     "code": "ECU",
     "x": 254.5,
-    "y": 215.6
+    "y": 215.6,
+    "label": [
+      232,
+      233,
+      "end"
+    ]
   },
   {
     "name": "Costa Rica",
     "region": "Amérique centrale",
     "code": "CRI",
     "x": 239.8,
-    "y": 187.3
+    "y": 187.3,
+    "label": [
+      216,
+      184,
+      "end"
+    ]
   }
 ]

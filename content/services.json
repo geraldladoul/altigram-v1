@@ -11,24 +11,68 @@
     "action": "Faire estimer mes stocks",
     "field": "stock",
     "tasks": [
-      {"title": "Dessiner le pied du tas", "text": "Sur le modèle du site, le contour suit la limite entre le matériau et la plateforme. Les tas qui se touchent sont repérés avec votre équipe."},
-      {"title": "Choisir la surface de base", "text": "Sol connu, relevé antérieur ou surface reconstruite depuis le pourtour : l’hypothèse retenue figure dans la synthèse."},
-      {"title": "Lire le volume par tas", "text": "Le volume compris entre le relief et sa base donne une quantité en m³. Un identifiant associe la valeur du tableau au bon stock sur le plan."},
-      {"title": "Comparer deux inventaires", "text": "Retrouvez le même identifiant et la même convention de base d’une campagne à l’autre. L’écart en m³ permet de repérer une variation à vérifier."}
+      {
+        "title": "Dessiner le pied du tas",
+        "text": "Sur le modèle du site, le contour suit la limite entre le matériau et la plateforme. Les tas qui se touchent sont repérés avec votre équipe."
+      },
+      {
+        "title": "Choisir la surface de base",
+        "text": "Sol connu, relevé antérieur ou surface reconstruite depuis le pourtour : l’hypothèse retenue figure dans la synthèse."
+      },
+      {
+        "title": "Lire le volume par tas",
+        "text": "Le volume compris entre le relief et sa base donne une quantité en m³. Un identifiant associe la valeur du tableau au bon stock sur le plan."
+      },
+      {
+        "title": "Comparer deux inventaires",
+        "text": "Retrouvez le même identifiant et la même convention de base d’une campagne à l’autre. L’écart en m³ permet de repérer une variation à vérifier."
+      }
     ],
-    "files": ["Plan des stocks avec un identifiant par tas", "Tableau des volumes en m³ et des variations si deux campagnes sont disponibles", "Estimation en tonnes pour les matériaux dont la masse volumique apparente est fournie", "Synthèse datée avec la base retenue et les zones à interpréter avec précaution"],
+    "files": [
+      "Plan des stocks avec un identifiant par tas",
+      "Tableau des volumes en m³ et des variations si deux campagnes sont disponibles",
+      "Estimation en tonnes pour les matériaux dont la masse volumique apparente est fournie",
+      "Synthèse datée avec la base retenue et les zones à interpréter avec précaution"
+    ],
     "steps": [
-      {"title": "Nommer les stocks", "text": "Vous indiquez les matériaux, les limites du parc et la date d’inventaire souhaitée."},
-      {"title": "Relever la plateforme", "text": "La campagne couvre les reliefs et les pieds de tas accessibles. Les limites masquées sont identifiées."},
-      {"title": "Rapprocher les chiffres", "text": "Vous recevez le plan et le tableau avec les mêmes identifiants. Le passage suivant peut reprendre cette nomenclature."}
+      {
+        "title": "Nommer les stocks",
+        "text": "Vous indiquez les matériaux, les limites du parc et la date d’inventaire souhaitée."
+      },
+      {
+        "title": "Relever la plateforme",
+        "text": "La campagne couvre les reliefs et les pieds de tas accessibles. Les limites masquées sont identifiées."
+      },
+      {
+        "title": "Rapprocher les chiffres",
+        "text": "Vous recevez le plan et le tableau avec les mêmes identifiants. Le passage suivant peut reprendre cette nomenclature."
+      }
     ],
-    "params": ["Commune, surface du parc et nombre approximatif de tas", "Nature des matériaux, stocks mitoyens et état connu de la plateforme", "Masse volumique apparente disponible par matériau si vous souhaitez des tonnes", "Date de clôture d’inventaire et fréquence des passages"],
+    "params": [
+      "Commune, surface du parc et nombre approximatif de tas",
+      "Nature des matériaux, stocks mitoyens et état connu de la plateforme",
+      "Masse volumique apparente disponible par matériau si vous souhaitez des tonnes",
+      "Date de clôture d’inventaire et fréquence des passages"
+    ],
     "faq": [
-      {"q": "Je connais le matériau, mais pas sa masse volumique. Que recevrai-je ?", "a": "Le plan et les volumes en m³ restent exploitables. Le tonnage se calcule lorsque vous fournissez une masse volumique apparente représentative du matériau en stock."},
-      {"q": "Puis-je rapprocher ces tonnes de mes bons de pesée ?", "a": "Oui, en gardant la méthode de chaque chiffre. La cubature estime une masse à partir d’un volume et d’une densité. Le pont-bascule pèse le chargement. Humidité et tassement influent sur la comparaison."},
-      {"q": "Et si le tas repose sur un sol en pente ?", "a": "Un relevé du sol avant stockage aide à définir la base. À défaut, nous convenons de la surface de référence et documentons l’incidence possible de cette hypothèse."}
+      {
+        "q": "Je connais le matériau, mais pas sa masse volumique. Que recevrai-je ?",
+        "a": "Le plan et les volumes en m³ restent exploitables. Le tonnage se calcule lorsque vous fournissez une masse volumique apparente représentative du matériau en stock."
+      },
+      {
+        "q": "Puis-je rapprocher ces tonnes de mes bons de pesée ?",
+        "a": "Oui, en gardant la méthode de chaque chiffre. La cubature estime une masse à partir d’un volume et d’une densité. Le pont-bascule pèse le chargement. Humidité et tassement influent sur la comparaison."
+      },
+      {
+        "q": "Et si le tas repose sur un sol en pente ?",
+        "a": "Un relevé du sol avant stockage aide à définir la base. À défaut, nous convenons de la surface de référence et documentons l’incidence possible de cette hypothèse."
+      }
     ],
-    "sectors": ["carrieres-recyclage", "geometres-bureaux-etudes", "btp-patrimoine"],
+    "sectors": [
+      "carrieres-recyclage",
+      "geometres-bureaux-etudes",
+      "btp-patrimoine"
+    ],
     "related": "photogrammetrie-drone"
   },
   {
@@ -43,24 +87,70 @@
     "action": "Préparer un relevé",
     "field": "releve",
     "tasks": [
-      {"title": "Couvrir l’ouvrage en photos", "text": "Un même détail apparaît sur plusieurs images. Ces correspondances servent à retrouver la position des points dans l’espace."},
-      {"title": "Produire une orthophoto", "text": "Cette vue du site à l’échelle donne à votre équipe un fond de plan pour repérer les ouvrages et mesurer en plan, selon les contrôles convenus."},
-      {"title": "Restituer un nuage de points", "text": "Les points reconstruits décrivent les surfaces visibles. Votre équipe peut les importer pour examiner le relief ou préparer des coupes."},
-      {"title": "Habiller le modèle 3D", "text": "Un maillage porte les textures photographiques. Vous pouvez faire tourner l’ouvrage pour lire un décroché, une pente ou la forme d’une façade."}
+      {
+        "title": "Couvrir l’ouvrage en photos",
+        "text": "Un même détail apparaît sur plusieurs images. Ces correspondances servent à retrouver la position des points dans l’espace."
+      },
+      {
+        "title": "Produire une orthophoto",
+        "text": "Cette vue du site à l’échelle donne à votre équipe un fond de plan pour repérer les ouvrages et mesurer en plan, selon les contrôles convenus."
+      },
+      {
+        "title": "Restituer un nuage de points",
+        "text": "Les points reconstruits décrivent les surfaces visibles. Votre équipe peut les importer pour examiner le relief ou préparer des coupes."
+      },
+      {
+        "title": "Habiller le modèle 3D",
+        "text": "Un maillage porte les textures photographiques. Vous pouvez faire tourner l’ouvrage pour lire un décroché, une pente ou la forme d’une façade."
+      }
     ],
-    "files": ["Orthophoto géoréférencée au format GeoTIFF selon commande", "Nuage de points LAS ou LAZ selon le logiciel destinataire", "Modèle texturé OBJ avec ses matériaux et textures selon commande", "Notice du relevé avec emprise, référentiel, résolution et contrôles convenus"],
+    "files": [
+      "Orthophoto géoréférencée au format GeoTIFF selon commande",
+      "Nuage de points LAS ou LAZ selon le logiciel destinataire",
+      "Modèle texturé OBJ avec ses matériaux et textures selon commande",
+      "Notice du relevé avec emprise, référentiel, résolution et contrôles convenus"
+    ],
     "steps": [
-      {"title": "Partir de votre outil", "text": "Vous précisez l’usage du fichier, votre logiciel, le système de coordonnées et les contrôles nécessaires."},
-      {"title": "Acquérir puis reconstruire", "text": "Les photos sont traitées dans Agisoft Metashape. Les surfaces cachées ou difficiles à reconstruire sont signalées."},
-      {"title": "Vérifier la remise", "text": "Le format et le référentiel sont rappelés à la livraison pour faciliter l’intégration dans votre projet."}
+      {
+        "title": "Partir de votre outil",
+        "text": "Vous précisez l’usage du fichier, votre logiciel, le système de coordonnées et les contrôles nécessaires."
+      },
+      {
+        "title": "Acquérir puis reconstruire",
+        "text": "Les photos sont traitées dans Agisoft Metashape. Les surfaces cachées ou difficiles à reconstruire sont signalées."
+      },
+      {
+        "title": "Vérifier la remise",
+        "text": "Le format et le référentiel sont rappelés à la livraison pour faciliter l’intégration dans votre projet."
+      }
     ],
-    "params": ["Emprise, relief et parties de l’ouvrage à restituer", "Format, système de coordonnées et logiciel destinataire", "Résolution attendue, appuis disponibles et contrôles à documenter", "Échéance d’intégration et nécessité d’un second passage"],
+    "params": [
+      "Emprise, relief et parties de l’ouvrage à restituer",
+      "Format, système de coordonnées et logiciel destinataire",
+      "Résolution attendue, appuis disponibles et contrôles à documenter",
+      "Échéance d’intégration et nécessité d’un second passage"
+    ],
     "faq": [
-      {"q": "Quel fichier dois-je demander pour travailler en plan ?", "a": "Pour repérer les ouvrages sur une vue à l’échelle, choisissez l’orthophoto. Pour interroger le relief, ajoutez un nuage de points ou un modèle adapté à votre logiciel."},
-      {"q": "Comment fixer la précision du relevé ?", "a": "Indiquez les mesures et les tolérances utiles à votre étude. Le devis précise la résolution visée et les contrôles convenus avec votre équipe. La taille d’un pixel ne suffit pas à établir la précision."},
-      {"q": "Pouvez-vous fixer la limite de propriété ?", "a": "Le relevé fournit un support de travail. Confiez toute demande de bornage au professionnel compétent."}
+      {
+        "q": "Quel fichier dois-je demander pour travailler en plan ?",
+        "a": "Pour repérer les ouvrages sur une vue à l’échelle, choisissez l’orthophoto. Pour interroger le relief, ajoutez un nuage de points ou un modèle adapté à votre logiciel."
+      },
+      {
+        "q": "Comment fixer la précision du relevé ?",
+        "a": "Indiquez les mesures et les tolérances utiles à votre étude. Le devis précise la résolution visée et les contrôles convenus avec votre équipe. La taille d’un pixel ne suffit pas à établir la précision."
+      },
+      {
+        "q": "Pouvez-vous fixer la limite de propriété ?",
+        "a": "Le relevé fournit un support de travail. Confiez toute demande de bornage au professionnel compétent."
+      }
     ],
-    "sectors": ["geometres-bureaux-etudes", "btp-patrimoine", "territoires-patrimoine-tourisme", "agriculture-environnement"],
+    "sectors": [
+      "geometres-bureaux-etudes",
+      "btp-patrimoine",
+      "territoires-patrimoine-tourisme",
+      "agriculture-environnement",
+      "archeologie-patrimoine"
+    ],
     "related": "cubature-stock-drone"
   },
   {
@@ -69,59 +159,142 @@
     "h1": "Documenter une toiture, une façade ou un ouvrage",
     "title": "Inspection de toiture et façade par drone en Île-de-France | Altigram",
     "desc": "Reliez une vue de situation, un détail haute résolution et un repère sur plan pour transmettre un dossier photo exploitable à votre couvreur ou expert.",
-    "intro": "Une tuile a bougé, un élément de façade paraît endommagé ou un ouvrage reste difficile à observer. Votre couvreur, gestionnaire ou expert reçoit des images indexées pour retrouver la zone et décider de la suite.",
-    "model": "DJI Matrice 4E",
-    "modelNote": "Configuration de référence avec téléobjectif pour associer contexte et détail. L’accès visuel et les angles utiles sont étudiés avant le passage.",
+    "intro": "Une tuile est cassée, un solin paraît soulevé ou une façade porte une trace après sinistre. Votre couvreur ou votre expert retrouve le bâtiment, le pan concerné et le détail à examiner sur une même planche.",
+    "model": "DJI Matrice 4T",
+    "modelNote": "Le téléobjectif du Matrice 4T cadre la maçonnerie ou la couverture en détail. Sur étude, sa caméra thermique permet de reprendre la zone en infrarouge dans des conditions adaptées.",
     "action": "Documenter un bâtiment",
     "field": "toiture",
     "tasks": [
-      {"title": "Situer la zone sur le bâtiment", "text": "Une vue d’ensemble montre le pan de toiture, la façade ou la travée dans son environnement."},
-      {"title": "Isoler un détail haute résolution", "text": "Le cadre resserré montre l’élément visible qui motive la demande. Le fichier porte le même repère que sa vue de situation."},
-      {"title": "Reporter le repère sur un plan", "text": "Une vue annotée permet à l’entreprise ou à l’expert de retrouver la zone photographiée sans parcourir le dossier image par image."}
+      {
+        "title": "Situer la zone sur le bâtiment",
+        "text": "Une vue d’ensemble montre le pan de toiture, la façade ou la travée dans son environnement."
+      },
+      {
+        "title": "Isoler un détail haute résolution",
+        "text": "Le cadre resserré montre l’élément visible qui motive la demande. Le fichier porte le même repère que sa vue de situation."
+      },
+      {
+        "title": "Reporter le repère sur un plan",
+        "text": "Une vue annotée permet à l’entreprise ou à l’expert de retrouver la zone photographiée sans parcourir le dossier image par image."
+      },
+      {
+        "title": "Examiner un écart thermique sur la zone",
+        "text": "Sur étude, un repère commun relie la zone de couverture endommagée à sa vue infrarouge. Un écart de température apparente guide les contrôles du bâtiment. Pour en déterminer la cause, votre spécialiste tient compte des conditions de mesure et de ses vérifications sur place."
+      }
     ],
-    "files": ["Dossier photo indexé avec vues générales et détails haute résolution", "Plan ou vue de repérage annotée avec les références des fichiers", "Export légendé pour le destinataire indiqué au devis"],
+    "files": [
+      "Dossier photo indexé avec vues générales et détails haute résolution",
+      "Plan ou vue de repérage annotée avec les références des fichiers",
+      "Export légendé pour le destinataire indiqué au devis",
+      "En option, paire visible et infrarouge de la zone avec ses conditions d’acquisition"
+    ],
     "steps": [
-      {"title": "Cibler l’observation", "text": "Vous transmettez l’adresse, vos photos existantes et les éléments à documenter en priorité."},
-      {"title": "Relier contexte et détail", "text": "Les axes sont choisis selon la visibilité et les accès. Chaque zone reçoit un repère commun."},
-      {"title": "Remettre le dossier", "text": "L’expert ou le professionnel du bâtiment s’appuie sur les observations visibles pour décider de ses vérifications."}
+      {
+        "title": "Cibler l’observation",
+        "text": "Vous transmettez l’adresse, vos photos existantes et les éléments à documenter en priorité."
+      },
+      {
+        "title": "Relier contexte et détail",
+        "text": "Les axes sont choisis selon la visibilité et les accès. Chaque zone reçoit un repère commun."
+      },
+      {
+        "title": "Remettre le dossier",
+        "text": "L’expert ou le professionnel du bâtiment s’appuie sur les observations visibles pour décider de ses vérifications."
+      }
     ],
-    "params": ["Adresse, type de bâtiment et hauteur approximative", "Zones visées, accès au site et plans disponibles", "Niveau de détail attendu et destinataire des images", "Échéance de visite ou d’expertise"],
+    "params": [
+      "Adresse, type de bâtiment et hauteur approximative",
+      "Zones visées, accès au site et plans disponibles",
+      "Niveau de détail attendu et destinataire des images",
+      "Échéance de visite ou d’expertise"
+    ],
     "faq": [
-      {"q": "Mon expert pourra-t-il retrouver le détail sur la toiture ?", "a": "Oui. Une référence commune relie le détail, la vue large et son repère sur plan. L’organisation peut reprendre vos propres numéros de zones."},
-      {"q": "Le dossier permet-il de conclure à l’origine d’une fuite ?", "a": "Le dossier documente ce qui est visible au moment du passage. Le couvreur ou l’expert confronte ces observations aux autres éléments de son diagnostic."},
-      {"q": "Peut-on reprendre le même point après travaux ?", "a": "Oui, si l’accès et les conditions du site le permettent. Indiquez dès la première demande les éléments que vous souhaitez comparer."}
+      {
+        "q": "Mon expert pourra-t-il retrouver le détail sur la toiture ?",
+        "a": "Oui. Une référence commune relie le détail, la vue large et son repère sur plan. L’organisation peut reprendre vos propres numéros de zones."
+      },
+      {
+        "q": "Le dossier permet-il de conclure à l’origine d’une fuite ?",
+        "a": "Le dossier documente ce qui est visible au moment du passage. Le couvreur ou l’expert confronte ces observations aux autres éléments de son diagnostic."
+      },
+      {
+        "q": "Peut-on reprendre le même point après travaux ?",
+        "a": "Oui, si l’accès et les conditions du site le permettent. Indiquez dès la première demande les éléments que vous souhaitez comparer."
+      }
     ],
-    "sectors": ["assurances-experts", "btp-patrimoine", "energie-industrie", "grands-sites-surete"],
+    "sectors": [
+      "assurances-experts",
+      "btp-patrimoine",
+      "energie-industrie",
+      "grands-sites-surete"
+    ],
     "related": "thermographie-drone"
   },
   {
     "id": "thermographie-drone",
     "short": "Thermographie aérienne",
     "h1": "Localiser un écart thermique à examiner",
-    "title": "Thermographie par drone de toiture et panneaux solaires | Altigram",
-    "desc": "Étudiez une campagne thermique sur toiture ou parc photovoltaïque. Retrouvez les écarts apparents grâce aux images visibles et infrarouges repérées.",
+    "title": "Thermographie par drone de panneaux solaires en Île-de-France | Altigram",
+    "desc": "Retrouvez le module à contrôler sur votre parc photovoltaïque, ou la zone à vérifier sur une toiture. Paires visible et infrarouge, repères et conditions de mesure.",
     "intro": "Sur une toiture ou un parc photovoltaïque, certaines zones peuvent présenter un écart thermique apparent. Les images visibles et infrarouges prises sur la même zone aident votre technicien à cibler un contrôle sur place.",
     "model": "DJI Matrice 4T",
     "modelNote": "Prestation sur étude. Le capteur thermique, le protocole et les conditions d’acquisition doivent convenir à la question posée.",
     "action": "Étudier une inspection thermique",
     "field": "thermo",
     "tasks": [
-      {"title": "Repérer un écart sur toiture", "text": "Le même repère situe la zone sur l’image visible et sur l’image infrarouge. Le rapport précise le contexte dans lequel l’écart a été observé."},
-      {"title": "Retrouver un panneau à contrôler", "text": "Une vue visible situe la rangée. Son image thermique associée aide l’exploitant à cibler le module ou le groupe de modules à examiner."}
+      {
+        "title": "Repérer un écart sur toiture",
+        "text": "Le même repère situe la zone sur l’image visible et sur l’image infrarouge. Le rapport précise le contexte dans lequel l’écart a été observé."
+      },
+      {
+        "title": "Retrouver un panneau à contrôler",
+        "text": "Une vue visible situe la rangée. Son image thermique associée aide l’exploitant à cibler le module ou le groupe de modules à examiner."
+      }
     ],
-    "files": ["Paires d’images visibles et infrarouges avec repères communs", "Plan de localisation des écarts apparents observés", "Note indiquant les conditions d’acquisition, l’échelle utilisée si disponible et les limites de lecture"],
+    "files": [
+      "Paires d’images visibles et infrarouges avec repères communs",
+      "Plan de localisation des écarts apparents observés",
+      "Note indiquant les conditions d’acquisition, l’échelle utilisée si disponible et les limites de lecture"
+    ],
     "steps": [
-      {"title": "Définir l’observation", "text": "Votre mainteneur précise la question et l’échelle de lecture utile. La faisabilité est étudiée pour le site."},
-      {"title": "Choisir le créneau", "text": "L’état de fonctionnement, l’ensoleillement, le vent et les matériaux entrent dans le choix du passage."},
-      {"title": "Transmettre les zones à vérifier", "text": "Chaque observation est rattachée à une zone identifiable. Votre équipe organise ses vérifications complémentaires."}
+      {
+        "title": "Définir l’observation",
+        "text": "Votre mainteneur précise la question et l’échelle de lecture utile. La faisabilité est étudiée pour le site."
+      },
+      {
+        "title": "Choisir le créneau",
+        "text": "Pour le photovoltaïque, l’exploitant précise la mise en service des rangées et le créneau d’ensoleillement. Pour le bâtiment, on recherche un contraste intérieur-extérieur exploitable. Vent, reflets et échauffement récent sont consignés."
+      },
+      {
+        "title": "Transmettre les zones à vérifier",
+        "text": "Chaque observation est rattachée à une zone identifiable. Votre équipe organise ses vérifications complémentaires."
+      }
     ],
-    "params": ["Type d’installation, emprise et plans disponibles", "Question de maintenance et précision de localisation attendue", "Conditions de fonctionnement et créneaux d’accès", "Destinataire des données et protocole éventuel du donneur d’ordre"],
+    "params": [
+      "Type d’installation, emprise et plans disponibles",
+      "Question de maintenance et précision de localisation attendue",
+      "Conditions de fonctionnement et créneaux d’accès",
+      "Destinataire des données et protocole éventuel du donneur d’ordre"
+    ],
     "faq": [
-      {"q": "Un panneau plus chaud est-il forcément défectueux ?", "a": "Plusieurs conditions peuvent expliquer un écart apparent. Le repérage permet au mainteneur de retrouver le panneau et d’effectuer les contrôles adaptés."},
-      {"q": "Pourquoi prévoir l’image visible du même secteur ?", "a": "Elle relie la forme thermique à un élément que l’équipe reconnaît sur place, par exemple une rangée de modules ou une émergence de toiture."},
-      {"q": "Peut-on programmer un nouveau passage après intervention ?", "a": "Oui, sur étude. Les conditions d’acquisition et l’état de l’installation sont relevés à chaque visite pour apprécier la comparabilité des images."}
+      {
+        "q": "Un panneau plus chaud est-il forcément défectueux ?",
+        "a": "Plusieurs conditions peuvent expliquer un écart apparent. Le repérage permet au mainteneur de retrouver le panneau et d’effectuer les contrôles adaptés."
+      },
+      {
+        "q": "Pourquoi prévoir l’image visible du même secteur ?",
+        "a": "Elle relie la forme thermique à un élément que l’équipe reconnaît sur place, par exemple une rangée de modules ou une émergence de toiture."
+      },
+      {
+        "q": "Peut-on programmer un nouveau passage après intervention ?",
+        "a": "Oui, sur étude. Les conditions d’acquisition et l’état de l’installation sont relevés à chaque visite pour apprécier la comparabilité des images."
+      }
     ],
-    "sectors": ["energie-industrie", "btp-patrimoine", "assurances-experts"],
+    "sectors": [
+      "energie-industrie",
+      "btp-patrimoine",
+      "assurances-experts"
+    ],
     "related": "inspection-toiture-drone"
   },
   {
@@ -136,55 +309,352 @@
     "action": "Organiser un suivi de chantier",
     "field": "chantier",
     "tasks": [
-      {"title": "Reprendre le même axe à deux dates", "text": "Les images sont classées par point de vue et par date pour suivre une phase de terrassement, une élévation ou une livraison."},
-      {"title": "Lire l’avancement sur une orthophoto", "text": "Cette vue du chantier à l’échelle situe les zones traitées et permet de partager un repérage commun en réunion."},
-      {"title": "Parcourir un panorama 360°", "text": "Un panorama resitue les accès et les ouvrages autour d’un même point. Le mode de consultation est choisi selon les outils de votre équipe."},
-      {"title": "Étudier une station à terme", "text": "Une station DJI Dock 3 avec Matrice 4D ou 4TD adapté figure parmi les options futures. Son implantation et les opérations à distance font l’objet d’une étude distincte."}
+      {
+        "title": "Reprendre le même axe à deux dates",
+        "text": "Les images sont classées par point de vue et par date pour suivre une phase de terrassement, une élévation ou une livraison."
+      },
+      {
+        "title": "Lire l’avancement sur une orthophoto",
+        "text": "Cette vue du chantier à l’échelle situe les zones traitées et permet de partager un repérage commun en réunion."
+      },
+      {
+        "title": "Parcourir un panorama 360°",
+        "text": "Un panorama resitue les accès et les ouvrages autour d’un même point. Le mode de consultation est choisi selon les outils de votre équipe."
+      },
+      {
+        "title": "Étudier une station à terme",
+        "text": "Une station DJI Dock 3 avec Matrice 4D ou 4TD adapté figure parmi les options futures. Son implantation et les opérations à distance font l’objet d’une étude distincte."
+      }
     ],
-    "files": ["Série d’images datées et nommées par point de vue", "Plan comparatif ou orthophoto d’avancement selon commande", "Panorama 360° et synthèse périodique selon commande"],
+    "files": [
+      "Série d’images datées et nommées par point de vue",
+      "Plan comparatif ou orthophoto d’avancement selon commande",
+      "Panorama 360° et synthèse périodique selon commande"
+    ],
     "steps": [
-      {"title": "Fixer les axes témoins", "text": "La première visite retient les zones qui devront rester lisibles pendant les travaux."},
-      {"title": "Revenir aux bons jalons", "text": "Passages mensuels, trimestriels ou liés aux étapes du chantier : le calendrier suit vos réunions et vos décisions."},
-      {"title": "Relire l’évolution", "text": "Les vues correspondantes sont présentées ensemble. Le classement peut être commun à plusieurs chantiers."}
+      {
+        "title": "Fixer les axes témoins",
+        "text": "La première visite retient les zones qui devront rester lisibles pendant les travaux."
+      },
+      {
+        "title": "Revenir aux bons jalons",
+        "text": "Passages mensuels, trimestriels ou liés aux étapes du chantier : le calendrier suit vos réunions et vos décisions."
+      },
+      {
+        "title": "Relire l’évolution",
+        "text": "Les vues correspondantes sont présentées ensemble. Le classement peut être commun à plusieurs chantiers."
+      }
     ],
-    "params": ["Commune, emprise et calendrier des travaux", "Axes souhaités, obstacles évolutifs et accès au site", "Rythme des réunions et fréquence de livraison", "Nombre de sites et documents attendus à chaque passage"],
+    "params": [
+      "Commune, emprise et calendrier des travaux",
+      "Axes souhaités, obstacles évolutifs et accès au site",
+      "Rythme des réunions et fréquence de livraison",
+      "Nombre de sites et documents attendus à chaque passage"
+    ],
     "faq": [
-      {"q": "Faut-il prévoir un passage tous les mois ?", "a": "Un rythme mensuel convient à certains chantiers. Une campagne avant remblaiement ou avant réception peut être plus utile si votre décision dépend d’un jalon précis."},
-      {"q": "Les images de plusieurs chantiers peuvent-elles être classées ensemble ?", "a": "Oui. Un code de site, un axe et une date peuvent former une nomenclature commune, définie au premier passage."},
-      {"q": "Le suivi nécessite-t-il une station sur site ?", "a": "Les campagnes proposées reposent sur des passages préparés avec votre équipe. Une implantation permanente relève d’une étude future spécifique."}
+      {
+        "q": "Faut-il prévoir un passage tous les mois ?",
+        "a": "Un rythme mensuel convient à certains chantiers. Une campagne avant remblaiement ou avant réception peut être plus utile si votre décision dépend d’un jalon précis."
+      },
+      {
+        "q": "Les images de plusieurs chantiers peuvent-elles être classées ensemble ?",
+        "a": "Oui. Un code de site, un axe et une date peuvent former une nomenclature commune, définie au premier passage."
+      },
+      {
+        "q": "Le suivi nécessite-t-il une station sur site ?",
+        "a": "Les campagnes proposées reposent sur des passages préparés avec votre équipe. Une implantation permanente relève d’une étude future spécifique."
+      }
     ],
-    "sectors": ["btp-patrimoine", "territoires-patrimoine-tourisme", "grands-sites-surete"],
-    "related": "photogrammetrie-drone"
+    "sectors": [
+      "btp-patrimoine",
+      "territoires-patrimoine-tourisme",
+      "grands-sites-surete"
+    ],
+    "related": "vues-drone-programme-immobilier-vefa"
   },
   {
     "id": "prise-de-vue-aerienne-cinema-documentaire",
     "short": "Prise de vue aérienne",
     "h1": "Préparer les plans aériens de votre tournage",
-    "title": "Télépilote drone pour documentaire, cinéma et publicité | Altigram",
-    "desc": "Préparez vos plans aériens avec Gérald Ladoul, opérateur de prise de vue aérienne depuis 2015. Repérage, axes, cadence et livraison convenus avec la production.",
-    "intro": "Un plan aérien peut situer le spectateur, accompagner un personnage ou révéler un lieu au bon moment. Gérald Ladoul prépare les axes avec la réalisation et s’intègre à l’organisation de votre équipe image.",
+    "title": "Télépilote drone pour tournage en France et à l’international | Altigram",
+    "desc": "Documentaire, cinéma, publicité ou film institutionnel. Gérald Ladoul prépare et tourne vos plans aériens en Île-de-France, dans toute la France et à l’international.",
+    "intro": "Quel plan fera découvrir le lieu au spectateur ? Gérald Ladoul, opérateur de prise de vue aérienne depuis 2015, prépare les axes avec la réalisation et tourne avec votre équipe image. Basé à Saint-Ouen-sur-Seine, il intervient dans toute la France et à l’international, selon les conditions de chaque tournage.",
     "model": "DJI Mavic 3 Pro",
     "modelNote": "Configuration de référence en repérage documentaire. Pour la fiction ou la publicité, un kit cinéma peut être étudié selon le cadre, le profil image et les moyens de la production.",
     "action": "Préparer un tournage",
     "field": "cinema",
     "tasks": [
-      {"title": "Installer un paysage", "text": "Un cadre large situe le relief, l’accès et l’échelle du lieu. L’horizon et la lumière sont préparés avec la direction de la photographie."},
-      {"title": "Accompagner un sujet", "text": "Le déplacement du cadre conserve un repère de direction pour le montage. Vitesse, distance et durée du plan sont travaillées avec la réalisation."},
-      {"title": "Révéler un lieu", "text": "Un premier plan masque une portion du paysage. En choisissant l’axe et le moment où elle apparaît, le mouvement sert le récit."}
+      {
+        "title": "Installer un paysage",
+        "text": "Un cadre large situe le relief, l’accès et l’échelle du lieu. L’horizon et la lumière sont préparés avec la direction de la photographie."
+      },
+      {
+        "title": "Accompagner un sujet",
+        "text": "Le déplacement du cadre conserve un repère de direction pour le montage. Vitesse, distance et durée du plan sont travaillées avec la réalisation."
+      },
+      {
+        "title": "Révéler un lieu",
+        "text": "Un premier plan masque une portion du paysage. En choisissant l’axe et le moment où elle apparaît, le mouvement sert le récit."
+      }
     ],
-    "files": ["Rushes organisés par séquence ou plans sélectionnés selon commande", "Cadence, profil image et ratio de cadre convenus avec l’équipe image", "Nommage, support ou mode de transfert définis avec la production"],
+    "files": [
+      "Rushes organisés par séquence ou plans sélectionnés selon commande",
+      "Cadence, profil image et ratio de cadre convenus avec l’équipe image",
+      "Nommage, support ou mode de transfert définis avec la production"
+    ],
     "steps": [
-      {"title": "Lire la séquence", "text": "Vous partagez une intention, un découpage ou une référence de mouvement. Nous identifions le rôle du plan dans le montage."},
-      {"title": "Préparer le terrain", "text": "Le repérage porte sur les axes, la lumière, les contraintes du lieu et le planning de l’équipe."},
-      {"title": "Tourner et remettre les images", "text": "Les prises sont identifiées à la livraison pour que le montage retrouve les variantes du cadre ou du mouvement."}
+      {
+        "title": "Lire la séquence",
+        "text": "Vous partagez une intention, un découpage ou une référence de mouvement. Nous identifions le rôle du plan dans le montage."
+      },
+      {
+        "title": "Préparer le terrain",
+        "text": "Le repérage porte sur les axes, la lumière, les contraintes du lieu et le planning de l’équipe."
+      },
+      {
+        "title": "Tourner et remettre les images",
+        "text": "Les prises sont identifiées à la livraison pour que le montage retrouve les variantes du cadre ou du mouvement."
+      }
     ],
-    "params": ["Lieu et fenêtre de tournage, en France ou à l’international sur étude", "Nature du projet, axes et mouvements recherchés", "Cadence, livrable 16:9 ou scope et profil image", "Équipe présente, jours de repérage et livraison des rushes"],
+    "params": [
+      "Lieu et fenêtre de tournage, en France ou à l’international sur étude",
+      "Nature du projet, axes et mouvements recherchés",
+      "Cadence, livrable 16:9 ou scope et profil image",
+      "Équipe présente, jours de repérage et livraison des rushes"
+    ],
     "faq": [
-      {"q": "Peut-on préparer le raccord avec nos caméras au sol ?", "a": "Oui. L’équipe image partage cadence, profil, balance des blancs et ratio de diffusion en préparation. Le matériel et les réglages se discutent à partir de ces éléments."},
-      {"q": "Pouvez-vous rejoindre une équipe documentaire légère ?", "a": "Le repérage et l’organisation du tournage peuvent être adaptés à une petite équipe. La prise de vue aérienne de Gérald s’inscrit dans une pratique documentaire depuis 2015."},
-      {"q": "Et pour un tournage hors de France ?", "a": "Indiquez le pays, la séquence, la période et le contact de production. La faisabilité, les conditions locales et les moyens de tournage sont étudiés projet par projet."}
+      {
+        "q": "Peut-on préparer le raccord avec nos caméras au sol ?",
+        "a": "Oui. L’équipe image partage cadence, profil, balance des blancs et ratio de diffusion en préparation. Le matériel et les réglages se discutent à partir de ces éléments."
+      },
+      {
+        "q": "Pouvez-vous rejoindre une équipe documentaire légère ?",
+        "a": "Le repérage et l’organisation du tournage peuvent être adaptés à une petite équipe. La prise de vue aérienne de Gérald s’inscrit dans une pratique documentaire depuis 2015."
+      },
+      {
+        "q": "Et pour un tournage hors de France ?",
+        "a": "Indiquez le pays, la séquence, la période et le contact de production. La faisabilité, les conditions locales et les moyens de tournage sont étudiés projet par projet."
+      }
     ],
-    "sectors": ["productions-agences", "territoires-patrimoine-tourisme", "agriculture-environnement"],
+    "sectors": [
+      "productions-agences",
+      "territoires-patrimoine-tourisme",
+      "agriculture-environnement"
+    ],
+    "related": "photogrammetrie-drone"
+  },
+  {
+    "id": "vues-drone-programme-immobilier-vefa",
+    "short": "Vues par étage pour la VEFA",
+    "h1": "Montrer la vue depuis un futur logement",
+    "title": "Vues par drone pour la VEFA en Île-de-France | Altigram",
+    "desc": "Photographiez sur site la vue d’un futur appartement. Recevez les images par étage, lot et orientation pour vos plans de vente et vos supports commerciaux.",
+    "intro": "« Quelle vue aura-t-on depuis le séjour du lot B302 ? » À partir de vos plans, Altigram prépare une photo prise sur site à la hauteur et dans l’axe prévus pour la fenêtre ou le balcon. Votre équipe peut l’associer au bon logement dès la vente en l’état futur d’achèvement (VEFA).",
+    "model": "Drone de prise de vue photographique",
+    "modelNote": "Focale, largeur du champ et hauteur de prise de vue sont convenues avec votre architecte ou votre perspectiviste.",
+    "action": "Préparer des vues par lot",
+    "field": "vefa",
+    "tasks": [
+      {
+        "title": "Placer le regard sur le plan",
+        "text": "Votre architecte désigne la baie ou le balcon, son orientation et la hauteur du regard au-dessus du plancher fini. Chaque position reçoit le numéro du lot."
+      },
+      {
+        "title": "Photographier l’environnement réel",
+        "text": "Sur le terrain, la prise de vue reprend la position prévue lorsque le chantier le permet. L’axe réellement photographié et tout décalage figurent sur la fiche."
+      },
+      {
+        "title": "Relier la vue au logement",
+        "text": "Un repère sur le plan montre d’où part le regard. Pour une perspective commerciale, le fichier photo peut servir de fond depuis la baie. Les éléments du programme ajoutés en image de synthèse sont identifiés."
+      }
+    ],
+    "files": [
+      "Photographies JPEG ou TIFF classées par bâtiment, étage, lot et orientation",
+      "Plan de repérage des prises de vue avec position, direction et cote convenue",
+      "Selon commande, fiche PDF avec plan et vue, ou fond photographique cadré pour le perspectiviste",
+      "Date de prise de vue et écarts éventuels de position ou de cadrage"
+    ],
+    "steps": [
+      {
+        "title": "Lire les plans de vente",
+        "text": "Vous transmettez le plan masse, les niveaux cotés et la liste des lots. Nous choisissons avec vous les vues qui aideront vraiment l’acquéreur."
+      },
+      {
+        "title": "Valider un cadrage témoin",
+        "text": "Un premier axe sert à valider la direction, le champ et le format du document. La série reprend ensuite cette convention."
+      },
+      {
+        "title": "Remettre une fiche par vue",
+        "text": "Votre équipe retrouve chaque photo dans le tableau des lots. Les versions destinées à l’intégration graphique sont distinguées des fichiers de prise de vue."
+      }
+    ],
+    "params": [
+      "Commune, phase des travaux et date de commercialisation",
+      "Plan masse orienté, altitudes des planchers et positions des baies",
+      "Liste des lots, étages, orientations et vues mutualisables",
+      "Format des plans de vente, besoin de panoramas ou d’intégration graphique"
+    ],
+    "faq": [
+      {
+        "q": "Peut-on préparer les vues avant la construction des étages ?",
+        "a": "Oui, si la position projetée reste accessible. Les cotes de votre architecte servent à placer le regard. Une grue, un obstacle ou une phase de chantier peut imposer un décalage, consigné sur la fiche."
+      },
+      {
+        "q": "Que représente exactement l’image remise à l’acheteur ?",
+        "a": "La photo montre l’environnement visible le jour du passage. Une fiche distingue la photo, la position projetée et les éventuels éléments de synthèse. Végétation, constructions voisines et ouvrages du programme peuvent évoluer."
+      },
+      {
+        "q": "Comment raccorder l’image à notre perspective intérieure ?",
+        "a": "Votre perspectiviste nous indique l’angle, la hauteur du regard, la focale ou son champ de vue et le format. La photo est remise avec ses références pour qu’il puisse ajuster le raccord."
+      }
+    ],
+    "sectors": [
+      "btp-patrimoine",
+      "geometres-bureaux-etudes"
+    ],
+    "related": "suivi-chantier-drone"
+  },
+  {
+    "id": "releve-lidar-drone-archeologie",
+    "short": "LiDAR et archéologie",
+    "h1": "Lire les microreliefs d’un site archéologique",
+    "title": "Relevé LiDAR par drone pour l’archéologie et le relief | Altigram",
+    "desc": "Étudiez un relevé laser pour repérer les microreliefs et préparer votre prospection. Nuage de points classé, modèle de terrain et ombrages selon le protocole.",
+    "intro": "Une levée de terre, un fossé peu marqué ou une ancienne terrasse peuvent se lire dans le relief. Avec votre équipe scientifique, Altigram étudie un relevé LiDAR, une mesure laser qui décrit la surface du terrain là où les impulsions atteignent le sol.",
+    "model": "Drone équipé d’un scanner laser topographique",
+    "modelNote": "Configuration mobilisée sur étude. Le couvert, la saison, le matériel disponible et les contrôles conditionnent le niveau de détail exploitable.",
+    "action": "Étudier un relevé LiDAR",
+    "field": "lidar",
+    "tasks": [
+      {
+        "title": "Définir les formes recherchées",
+        "text": "Votre équipe précise la taille des microreliefs, l’emprise, le couvert et la résolution utile à sa prospection."
+      },
+      {
+        "title": "Distinguer le sol de la végétation",
+        "text": "Le traitement classe les retours du laser. Sous couvert, il faut des ouvertures dans le feuillage pour obtenir des points au sol. Leur répartition et les lacunes sont documentées."
+      },
+      {
+        "title": "Lire le relief sous plusieurs éclairages",
+        "text": "À partir des points classés sol, un modèle numérique de terrain et des ombrages de directions différentes aident à suivre une forme et à préparer une vérification sur place."
+      }
+    ],
+    "files": [
+      "Nuage de points géoréférencé LAS ou LAZ, avec classes convenues",
+      "Selon la couverture réelle, modèle numérique de terrain GeoTIFF et vues ombrées",
+      "Note de résolution, contrôles et zones pauvres en points sol",
+      "Selon commande, coupes sur les axes choisis par votre équipe"
+    ],
+    "steps": [
+      {
+        "title": "Étudier la faisabilité",
+        "text": "Archéologues, gestionnaire et donneur d’ordre précisent les accès, la saison, les démarches applicables et le circuit de diffusion."
+      },
+      {
+        "title": "Préparer l’acquisition",
+        "text": "Nous convenons du système de coordonnées, des contrôles et du niveau de détail puis confirmons le dispositif mobilisable."
+      },
+      {
+        "title": "Transmettre les données",
+        "text": "Les fichiers et leurs limites accompagnent la restitution. Votre équipe interprète les formes et décide des observations de terrain."
+      }
+    ],
+    "params": [
+      "Emprise à communiquer en privé et accord du gestionnaire",
+      "Type de couvert, saison envisagée et dimensions des formes recherchées",
+      "Référentiel, produits SIG attendus et contrôles",
+      "Destinataires habilités et règles de diffusion du projet"
+    ],
+    "faq": [
+      {
+        "q": "Le laser retrouve-t-il les structures enfouies ?",
+        "a": "Le modèle décrit la surface du sol atteinte par le laser. Un relief discret peut orienter une prospection. L’identification d’un vestige et l’étude du sous-sol relèvent des méthodes de votre équipe archéologique."
+      },
+      {
+        "q": "Peut-on travailler en forêt ?",
+        "a": "La faisabilité dépend de la densité du feuillage et du sous-bois. Une période sans feuilles peut être préférable pour les feuillus. Une zone pauvre en retours sol reste signalée dans la livraison."
+      },
+      {
+        "q": "Comment sont partagées les coordonnées du site ?",
+        "a": "La diffusion est convenue avec le responsable scientifique. Les emprises, coordonnées et fichiers du projet sont remis aux destinataires convenus."
+      }
+    ],
+    "sectors": [
+      "archeologie-patrimoine",
+      "geometres-bureaux-etudes",
+      "territoires-patrimoine-tourisme"
+    ],
+    "related": "photogrammetrie-drone"
+  },
+  {
+    "id": "cartographie-multispectrale-agricole",
+    "short": "Cartographie multispectrale agricole",
+    "h1": "Repérer les différences dans une parcelle par imagerie multispectrale",
+    "title": "Drone multispectral pour parcelles et sols en Île-de-France | Altigram",
+    "desc": "Repérez les différences de surface d’une parcelle pour cibler les prélèvements de sol. Cartes géoréférencées, zones d’échantillonnage et contrôles sur étude.",
+    "intro": "Quelles zones de la parcelle méritent un prélèvement ? Une caméra multispectrale cartographie les différences de lumière réfléchie. Sur une culture, elle aide à repérer des contrastes de végétation. Sur sol nu, elle aide votre agronome à choisir où échantillonner pour étudier la composition du sol.",
+    "model": "Drone à caméra multispectrale",
+    "modelNote": "Acquisition sur étude avec votre agronome. Les bandes disponibles, l’étalonnage et les prélèvements de référence sont définis avant l’engagement.",
+    "action": "Étudier une parcelle",
+    "field": "multispectral",
+    "tasks": [
+      {
+        "title": "Distinguer couvert et sol nu",
+        "text": "Sur une parcelle cultivée, la carte montre les contrastes du couvert végétal. Pour étudier le sol, votre agronome choisit un passage sur sol nu et signale les résidus, le dernier travail du sol et son état d’humidité."
+      },
+      {
+        "title": "Comparer les réponses de surface",
+        "text": "Des références d’étalonnage et des conditions d’éclairement documentées rendent les bandes comparables. Les ombres et zones inexploitables sont repérées."
+      },
+      {
+        "title": "Orienter les prélèvements",
+        "text": "Votre agronome retient des points dans les zones contrastées et les zones intermédiaires. Les analyses de sol précisent ensuite la nature de ces différences."
+      }
+    ],
+    "files": [
+      "Mosaïques géoréférencées par bande au format GeoTIFF selon protocole",
+      "Carte des zones à échantillonner et des surfaces masquées",
+      "Points de prélèvement proposés au format CSV ou SIG convenu",
+      "Note d’acquisition indiquant la date, les conditions de surface et l’étalonnage"
+    ],
+    "steps": [
+      {
+        "title": "Poser la question agronomique",
+        "text": "Vous précisez l’historique de la parcelle, le constituant étudié et les analyses déjà disponibles."
+      },
+      {
+        "title": "Choisir la fenêtre d’acquisition",
+        "text": "La couverture du sol, l’humidité et la lumière orientent le passage. Le protocole est ajusté si l’objectif porte sur un couvert végétal."
+      },
+      {
+        "title": "Croiser image et terrain",
+        "text": "L’agronome rapproche les contrastes des prélèvements. Une carte quantitative d’un constituant demande un modèle calibré localement et testé sur des échantillons indépendants."
+      }
+    ],
+    "params": [
+      "Commune, contours et surface de la parcelle",
+      "Culture, stade, état du sol nu et calendrier des interventions",
+      "Objectif agronomique, prélèvements et analyses disponibles",
+      "Bandes utiles, format SIG et campagnes à comparer"
+    ],
+    "faq": [
+      {
+        "q": "La carte donne-t-elle directement les teneurs du sol ?",
+        "a": "Elle cartographie d’abord des différences de lumière réfléchie en surface. L’humidité, la rugosité ou les résidus peuvent modifier le signal. L’analyse d’échantillons sert à établir la composition recherchée."
+      },
+      {
+        "q": "Et si la culture couvre déjà le sol ?",
+        "a": "Le signal décrit surtout le couvert. Un indice de végétation peut aider à repérer une hétérogénéité de culture. Pour une étude du sol nu, nous choisissons une autre fenêtre."
+      },
+      {
+        "q": "Puis-je retrouver les points avec mon équipe ?",
+        "a": "Oui. Le système de coordonnées et le format des points sont définis avec vous pour préparer la sortie de terrain dans votre logiciel."
+      }
+    ],
+    "sectors": [
+      "agriculture-environnement",
+      "geometres-bureaux-etudes"
+    ],
     "related": "photogrammetrie-drone"
   }
 ]

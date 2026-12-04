@@ -1,11 +1,4 @@
 <?php
-return [
-    'cubature-stock-drone' => 'Cubature de stocks',
-    'photogrammetrie-drone' => 'Photogrammétrie et modèle 3D',
-    'inspection-toiture-drone' => 'Inspection de toiture et façade',
-    'thermographie-drone' => 'Thermographie aérienne',
-    'suivi-chantier-drone' => 'Suivi de chantier',
-    'prise-de-vue-aerienne-cinema-documentaire' => 'Prise de vue cinéma et documentaire',
-    'programme-recurrent' => 'Programme récurrent',
-    'general' => 'Projet à préciser',
-];
+declare(strict_types=1);
+// Référentiel issu des mêmes données éditoriales que le formulaire.
+return json_decode(file_get_contents(__DIR__ . '/missions.json'), true, 16, JSON_THROW_ON_ERROR);

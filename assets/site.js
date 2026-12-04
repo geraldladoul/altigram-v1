@@ -22,3 +22,17 @@ sectorChoice?.addEventListener('change',()=>{
     panel.hidden=panel.dataset.sectorPanel!==sectorChoice.value;
   });
 });
+document.querySelectorAll('[data-reel-src]').forEach(start=>{
+  start.addEventListener('click',event=>{
+    if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+    event.preventDefault();
+    const player=document.createElement('iframe');
+    player.title='Showreel drone de Gérald Ladoul sur YouTube';
+    player.referrerPolicy='strict-origin-when-cross-origin';
+    player.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+    player.allowFullscreen=true;
+    player.src=start.dataset.reelSrc+'?autoplay=1&playsinline=1&rel=0';
+    start.replaceWith(player);
+    player.focus();
+  });
+});

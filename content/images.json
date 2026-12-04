@@ -1,49 +1,5 @@
 {
-  "toiture": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": ""
-  },
-  "station": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": "Perspective sur étude · Station et drone de catégorie correspondante"
-  },
-  "toiture-thermique": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": "Illustration de mission thermique · Couverture et nacelle orientée vers la toiture"
-  },
-  "hero": {
-    "mobile": [
-      768,
-      594
-    ],
-    "large": [
-      1536,
-      1024
-    ],
-    "alt": ""
-  },
-  "panorama-chantier": {
+  "cadre-paysage": {
     "mobile": [
       440,
       194
@@ -52,18 +8,7 @@
       764,
       337
     ],
-    "alt": "Extrait panoramique illustratif du chantier"
-  },
-  "detail-toiture": {
-    "mobile": [
-      440,
-      195
-    ],
-    "large": [
-      764,
-      338
-    ],
-    "alt": "Exemple de détail photographique de couverture"
+    "alt": "Cadre large de paysage · Exemple cinéma"
   },
   "cadre-revelation": {
     "mobile": [
@@ -76,50 +21,6 @@
     ],
     "alt": "Révélation progressive du lieu · Exemple cinéma"
   },
-  "releve": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": ""
-  },
-  "chantier": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": ""
-  },
-  "environnement": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": "Illustration de mission · Observation de milieux agricoles et naturels"
-  },
-  "thermo": {
-    "mobile": [
-      560,
-      278
-    ],
-    "large": [
-      1024,
-      508
-    ],
-    "alt": ""
-  },
   "cadre-suivi": {
     "mobile": [
       440,
@@ -131,16 +32,27 @@
     ],
     "alt": "Cadre de suivi d’un sujet · Exemple cinéma"
   },
-  "cadre-paysage": {
+  "chantier": {
     "mobile": [
-      440,
-      194
+      560,
+      278
     ],
     "large": [
-      764,
-      337
+      1024,
+      508
     ],
-    "alt": "Cadre large de paysage · Exemple cinéma"
+    "alt": "Sur le chantier, un drone au premier plan et une grue devant le bâtiment en construction."
+  },
+  "chantier-site": {
+    "mobile": [
+      640,
+      429
+    ],
+    "large": [
+      1264,
+      848
+    ],
+    "alt": "Vue d’ensemble des ouvrages et des grues du chantier à une date de passage."
   },
   "cinema": {
     "mobile": [
@@ -151,18 +63,216 @@
       1024,
       508
     ],
-    "alt": ""
+    "alt": "cinema"
+  },
+  "detail-toiture": {
+    "mobile": [
+      440,
+      195
+    ],
+    "large": [
+      764,
+      338
+    ],
+    "alt": "Détail d’une couverture en tuiles à examiner."
+  },
+  "environnement": {
+    "mobile": [
+      640,
+      360
+    ],
+    "large": [
+      1365,
+      768
+    ],
+    "alt": "Les rangs de la parcelle se prolongent en couleurs multispectrales."
+  },
+  "environnement-visible": {
+    "mobile": [
+      640,
+      360
+    ],
+    "large": [
+      1365,
+      768
+    ],
+    "alt": "Vue en lumière visible du même sujet."
+  },
+  "hero": {
+    "mobile": [
+      768,
+      594
+    ],
+    "large": [
+      1536,
+      1024
+    ],
+    "alt": "Une carrière de granulats et son relevé de terrain, avec le drone de cartographie au premier plan."
+  },
+  "lidar": {
+    "mobile": [
+      640,
+      360
+    ],
+    "large": [
+      1500,
+      844
+    ],
+    "alt": "Le couvert forestier laisse apparaître un relief ombré qui révèle les formes du terrain."
+  },
+  "panorama-chantier": {
+    "mobile": [
+      440,
+      194
+    ],
+    "large": [
+      764,
+      337
+    ],
+    "alt": "Panorama du chantier pour repérer les ouvrages."
+  },
+  "releve": {
+    "mobile": [
+      640,
+      357
+    ],
+    "large": [
+      1376,
+      768
+    ],
+    "alt": "Un ouvrage en brique sur l’eau passe de la photographie au maillage et au nuage de points."
+  },
+  "releve-visible": {
+    "mobile": [
+      640,
+      357
+    ],
+    "large": [
+      1376,
+      768
+    ],
+    "alt": "Vue en lumière visible du même sujet."
+  },
+  "showreel": {
+    "mobile": [
+      640,
+      360
+    ],
+    "large": [
+      1280,
+      720
+    ],
+    "alt": "Affiche du showreel de Gérald Ladoul, avec un plan du littoral."
+  },
+  "station": {
+    "mobile": [
+      640,
+      360
+    ],
+    "large": [
+      1500,
+      844
+    ],
+    "alt": "Station fermée pour un suivi automatisé sur site. Implantation du DJI Dock 3 sur étude."
   },
   "stock": {
     "mobile": [
-      560,
-      278
+      640,
+      427
     ],
     "large": [
-      1024,
-      508
+      1536,
+      1024
     ],
-    "alt": ""
+    "alt": "Le maillage suit le relief d’un tas de granulats jusqu’à son contour au sol."
+  },
+  "stock-visible": {
+    "mobile": [
+      640,
+      427
+    ],
+    "large": [
+      1536,
+      1024
+    ],
+    "alt": "Vue en lumière visible du même sujet."
+  },
+  "thermo": {
+    "mobile": [
+      640,
+      509
+    ],
+    "large": [
+      1096,
+      871
+    ],
+    "alt": "Sur les mêmes rangées photovoltaïques, le visible laisse progressivement place aux couleurs thermiques."
+  },
+  "thermo-visible": {
+    "mobile": [
+      640,
+      509
+    ],
+    "large": [
+      1096,
+      871
+    ],
+    "alt": "Vue en lumière visible du même sujet."
+  },
+  "toiture": {
+    "mobile": [
+      640,
+      427
+    ],
+    "large": [
+      1535,
+      1024
+    ],
+    "alt": "Sur le versant en tuiles, un rectangle repère la tuile cassée à examiner."
+  },
+  "toiture-thermique": {
+    "mobile": [
+      640,
+      323
+    ],
+    "large": [
+      1456,
+      735
+    ],
+    "alt": "Sur le bâtiment, les écarts thermiques apparaissent autour du lanterneau et des ouvertures."
+  },
+  "toiture-thermique-visible": {
+    "mobile": [
+      640,
+      323
+    ],
+    "large": [
+      1456,
+      735
+    ],
+    "alt": "Vue en lumière visible du même sujet."
+  },
+  "toiture-visible": {
+    "mobile": [
+      640,
+      427
+    ],
+    "large": [
+      1535,
+      1024
+    ],
+    "alt": "Vue en lumière visible du même sujet."
+  },
+  "vefa": {
+    "mobile": [
+      640,
+      360
+    ],
+    "large": [
+      1500,
+      844
+    ],
+    "alt": "Depuis la hauteur d’un futur logement, la vue s’ouvre sur le quartier et l’horizon urbain."
   },
   "visible-pv": {
     "mobile": [
@@ -173,6 +283,138 @@
       764,
       337
     ],
-    "alt": "Exemple de vue visible d’une installation photovoltaïque"
+    "alt": "Vue en lumière visible des rangées photovoltaïques."
+  },
+  "carte-stock": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Stocks de granulats, convoyeurs et pistes dans une carrière."
+  },
+  "carte-releve": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Façades en briques et toitures d’un ancien bâtiment industriel à relever."
+  },
+  "carte-toiture": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Tuiles cassées près d’une cheminée en briques sur une toiture ancienne."
+  },
+  "carte-thermo": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Rangées de panneaux photovoltaïques devant un paysage de collines."
+  },
+  "carte-chantier": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Bâtiment en construction, ouvriers et grue à tour."
+  },
+  "carte-cinema": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Vue aérienne d’une rivière turquoise entre des falaises ocre et une forêt."
+  },
+  "carte-environnement": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Champs, haies et rivière dans un paysage agricole."
+  },
+  "mission-releve": {
+    "mobile": [
+      640,
+      357
+    ],
+    "large": [
+      1376,
+      768
+    ],
+    "alt": "Ouvrage en briques présenté en photographie, maillage et nuage de points."
+  },
+  "mission-toiture": {
+    "mobile": [
+      640,
+      427
+    ],
+    "large": [
+      1264,
+      843
+    ],
+    "alt": "Toiture en terre cuite avec repérage d’une tuile endommagée."
+  },
+  "mission-thermo-batiment": {
+    "mobile": [
+      640,
+      323
+    ],
+    "large": [
+      1456,
+      735
+    ],
+    "alt": "Toit et façade d’un bâtiment avec transition vers une représentation thermique."
+  },
+  "mission-thermo-pv": {
+    "mobile": [
+      640,
+      524
+    ],
+    "large": [
+      1134,
+      928
+    ],
+    "alt": "Parc photovoltaïque avec transition du visible à une représentation thermique."
+  },
+  "station-dock2": {
+    "mobile": [
+      640,
+      317
+    ],
+    "large": [
+      1780,
+      883
+    ],
+    "alt": "Illustration d’un DJI Dock 2 ouvert sur un chantier, prêt à recevoir le drone en vol."
   }
 }

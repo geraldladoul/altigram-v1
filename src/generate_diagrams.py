@@ -214,7 +214,7 @@ def mark(x,y):
 
 def make_photo():
     model=ground()+roof_model('texture')
-    save('releve-ouvrage','Survol illustré d’un petit bâtiment avec un drone de cartographie',model+drone(355,60,1.22)+line([(351,89),(327,145)],'#58887a',2,'6 7'))
+    save('releve-ouvrage','Vue d’ensemble du bâtiment à relever',model)
     top=top_roof()
     a=top
     for i,x in enumerate([77,162,247,332,417]):

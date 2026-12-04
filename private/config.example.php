@@ -10,6 +10,6 @@ return [
     'smtp_username' => '', // Adresse complète de la boîte du domaine vérifiée.
     'smtp_password' => '',
     'from_email' => '', // Même boîte que smtp_username.
-    'to_email' => '', // Destinataire réel des deux types de demandes.
+    'to_email' => 'contact@altigram.fr', // Destinataire réel des deux types de demandes.
     'rate_secret' => '', // Chaîne aléatoire privée de 32 octets minimum.
 ];

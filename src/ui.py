@@ -41,28 +41,26 @@ def pill(text):
 def brand():
     return '<span class="brand"><img src="/assets/brand/symbole.svg" width="46" height="28" alt=""><span>ALTIGRAM</span></span>'
 
-ALT={
-'hero':'Illustration de principe d’un drone de cartographie au premier plan d’une carrière de granulats.',
-'stock':'Drone de cartographie devant les stocks de granulats d’une carrière, illustration de principe.',
-'releve':'Drone de relevé devant un ouvrage à restituer en trois dimensions, illustration de principe.',
-'toiture':'Drone d’inspection devant une couverture à documenter, illustration de principe.',
-'thermo':'Drone de catégorie thermique devant des panneaux photovoltaïques, illustration de principe.',
-'chantier':'Drone de cartographie devant un chantier en cours, illustration de principe.',
-'cinema':'Drone de prise de vue au repérage d’un paysage, illustration de principe.'}
 from pathlib import Path
 import json
 IMAGES=json.loads((Path(__file__).resolve().parents[1]/'content/images.json').read_text(encoding='utf-8'))
+def field_asset(field):
+    return {'cinema':'showreel','multispectral':'environnement','chantier':'chantier-site','accueil-chantier':'chantier'}.get(field,field)
 def picture(field,priority=False,sizes='(max-width: 700px) 100vw, 55vw'):
+    field=field_asset(field)
     path='/assets/field/'+field
     info=IMAGES[field]
     sw,sh=info['mobile'];w,h=info['large']
     loading='fetchpriority="high" loading="eager"' if priority else 'loading="lazy" decoding="async"'
-    alt=info['alt'] or ALT[field]
+    alt=info['alt']
     return f'<picture><source media="(max-width: 620px)" srcset="{path}-sm.webp" width="{sw}" height="{sh}"><img src="{path}-lg.webp" srcset="{path}-sm.webp {sw}w, {path}-lg.webp {w}w" sizes="{e(sizes)}" width="{w}" height="{h}" alt="{e(alt)}" {loading}></picture>'
 def examples(kind):
-    names={'cinema':['cadre-paysage','cadre-suivi','cadre-revelation'],'inspection':['detail-toiture'],'suivi':['panorama-chantier','station'],'thermo':['toiture-thermique','visible-pv']}.get(kind,[])
+    if kind=='thermo':
+        names=['mission-thermo-batiment','mission-thermo-pv']
+        return '<div class="ag-plates thermal-photos">'+''.join(f'<figure class="ag-plate"><a href="/assets/field/{n}-lg.webp" aria-label="Agrandir {e(IMAGES[n]["alt"])}">{picture(n)}</a></figure>' for n in names)+'</div>'
+    names={'inspection':['detail-toiture'],'suivi':['panorama-chantier','station-dock2']}.get(kind,[])
     if not names:return ''
-    return '<div class="ag-plates">' + ''.join(f'<figure class="ag-plate"><a href="/assets/field/{n}-lg.webp" aria-label="Agrandir : {e(IMAGES[n]["alt"])}">{picture(n)}</a><figcaption>{e(IMAGES[n]["alt"])} · Illustration de principe</figcaption></figure>' for n in names)+'</div>'
+    return '<div class="ag-plates">' + ''.join(f'<figure class="ag-plate"><a href="/assets/field/{n}-lg.webp" aria-label="Agrandir : {e(IMAGES[n]["alt"])}">{picture(n)}</a><figcaption>{e(IMAGES[n]["alt"])}</figcaption></figure>' for n in names)+'</div>'
 def band(title,body,origin,mission='general',action='Demander un devis'):
     return f'<section class="contact-band" id="demande"><div class="wrap band-content"><div>{kicker("Votre projet")}<h2>{e(title)}</h2><p>{e(body)}</p></div><div class="actions">{button(contact_url(origin,mission),action)}{link(contact_url(origin,mission,"question"),"Poser une question","quiet light")}</div></div></section>'
 def nav(path,mission="general"):

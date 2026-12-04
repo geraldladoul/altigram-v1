@@ -28,7 +28,6 @@ SAMPLES = {
         ('chantier-dates.svg','Même axe à deux dates','Mars et avril sont deux passages illustratifs conservant l’emprise et l’orientation.'),
         ('chantier-ortho.svg','Plan d’avancement','La zone identifiée se retrouve sur le fond de plan commun à l’équipe.'),
         ('chantier-panorama.svg','Panorama du chantier','Cet extrait montre comment situer plusieurs ouvrages depuis un seul point de vue.'),
-        ('chantier-station.svg','Station sur étude','Schéma de catégorie. DJI Dock 3 et Matrice 4D ou 4TD sont des configurations futures à qualifier.'),
     ],
     'cinema': [
         ('cinema-paysage.svg','Plan de paysage','Storyboard 16:9. La succession de caps donne au spectateur une lecture du littoral.'),
@@ -47,7 +46,7 @@ STEPS = {
         ('stock-tonnes.svg','Le tonnage','250 m³ × 1,6 t/m³ = 400 t estimées. À 1,8 t/m³, le même tas représente 450 t estimées.'),
     ],
     'photo': [
-        ('releve-ouvrage.svg','L’ouvrage','Le bâtiment est photographié sous plusieurs angles. Le drone de cartographie est ici représenté par un schéma de catégorie.'),
+        ('releve-ouvrage.svg','L’ouvrage','L’équipe photographie ce bâtiment sous plusieurs angles pour reconstituer la forme du toit et de ses façades.'),
         ('releve-recouvrement.svg','Les prises de vue','D’une photo à l’autre, les empreintes se recouvrent pour revoir les mêmes parties du toit.'),
         ('releve-correspondance.svg','Le point commun','Le même lanterneau est repéré sur deux photos prises à des positions différentes.'),
         ('releve-liens.svg','Les correspondances','Les correspondances se multiplient sur les parties communes de l’ouvrage. Elles servent à reconstituer la géométrie des prises de vue.'),

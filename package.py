@@ -12,18 +12,18 @@ def add_dir(z,src,prefix,private=False):
 def packages(dest,public):
     build(public);verify(ROOT/'dist')
     dest.mkdir(parents=True,exist_ok=True)
-    with ZipFile(dest/'Altigram-V1-Hostinger.zip','w',ZIP_DEFLATED) as z:
+    with ZipFile(dest/'Altigram-V2-Hostinger.zip','w',ZIP_DEFLATED) as z:
         add_dir(z,ROOT/'dist','public_html')
         z.write(ROOT/'hostinger/contact.php','public_html/contact.php')
         add_dir(z,ROOT/'private','altigram-private',True)
         z.write(ROOT/'docs/Guide-Altigram.md','Guide-Altigram.md')
-    with ZipFile(dest/'Altigram-V1-Sources.zip','w',ZIP_DEFLATED) as z:
+    with ZipFile(dest/'Altigram-V2-Sources.zip','w',ZIP_DEFLATED) as z:
         for folder in ('src','assets','content','docs','hostinger','private'):
             add_dir(z,ROOT/folder,'altigram/'+folder,folder=='private')
         for name in ('build.py','verify.py','package.py','.gitignore'):
             z.write(ROOT/name,'altigram/'+name)
         z.write(ROOT/'docs/Guide-Altigram.md','altigram/LISEZ-MOI.md')
-    for f in sorted(dest.glob('Altigram-V1-*.zip')):
+    for f in sorted(dest.glob('Altigram-V2-*.zip')):
         with ZipFile(f) as z:assert z.testzip() is None
         print(f'{f.name} · {f.stat().st_size:,} octets')
 if __name__=='__main__':

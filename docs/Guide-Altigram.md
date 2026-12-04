@@ -1,10 +1,10 @@
-# Altigram · Guide de la V1
+# Altigram · Guide de la V2
 
 ## Ouvrir et présenter le site
 
 Ouvrir l’aperçu Sites avec le compte propriétaire, sur ordinateur ou sur téléphone. Pour une présentation à un prospect, utiliser l’appareil connecté ou le partage d’écran. Le site reste privé et demande aux moteurs de ne pas l’indexer.
 
-L’accueil permet d’aller directement aux six prestations. Pour une démonstration rapide, choisir **Mesurer**, essayer **1,8 t/m³**, puis ouvrir **Demander un cubage pour mon site**. Pour une production, choisir **Montrer**, ouvrir le parcours de Gérald puis **Demander un devis tournage**. La validation en démonstration conserve les coordonnées dans la page.
+L’accueil permet d’aller directement aux prestations de mesure, d’inspection, de suivi et de tournage. Pour une démonstration rapide, choisir **Mesurer**, essayer **1,8 t/m³**, puis ouvrir **Demander un cubage pour mon site**. Pour une production, choisir **Montrer**, ouvrir le parcours de Gérald puis **Demander un devis tournage**. En démonstration, la validation confirme le parcours dans la page. Pour un expert après sinistre, ouvrir **Inspection de toiture**, agrandir le détail puis choisir **Poser une question**.
 
 ## Retoucher et reconstruire
 
@@ -22,20 +22,22 @@ Ouvrir http://127.0.0.1:8080/ et arrêter le serveur avec Ctrl+C. Le serveur loc
 |---|---|
 | Texte, tâches, livrables, FAQ et titre SEO d’une prestation | `content/services.json`, entrée identifiée par son `id` |
 | Fiche métier ou secteur ancré | `content/sectors.json`. Copier la structure d’une entrée comparable, attribuer un identifiant unique et désigner des prestations existantes. Le sélecteur d’accueil se remplit automatiquement. |
-| Photo de la mission toiture | `assets/field/toiture-lg.webp` et `toiture-sm.webp`. Ces deux fichiers alimentent aussi les vignettes associées. Pour changer uniquement le grand plan de la page, ajouter une paire et une entrée dans `content/images.json`, puis changer l’appel de la figure principale dans `src/pages.py` pour cette prestation. |
-| Légendes et dimensions des photos | `content/images.json` et les alternatives de référence dans `src/ui.py`. Mettre à jour `docs/inventaire-medias.csv`. |
+| Photo de la mission toiture | `assets/field/toiture-lg.webp` et `toiture-sm.webp`. Ces deux fichiers montrent le résultat final. Les fichiers `toiture-visible-{lg,sm}.webp` doivent correspondre au même cadrage pour animer la transition. Pour changer uniquement le grand plan de la page, ajouter une paire et une entrée dans `content/images.json`, puis changer l’appel de la figure principale dans `src/pages.py` pour cette prestation. |
+| Légendes et dimensions des photos | `content/images.json`. Mettre à jour `docs/inventaire-medias.csv`. |
 | Couleurs, identité et navigation | `assets/tokens.css`, `assets/brand/`, `assets/site.css`, `src/ui.py` |
 | Accueil, pages et carte | `src/home.py`, `src/pages.py`, `src/worldmap.py`, `content/pays.json` |
 | Étape d’animatique | `src/diagrams.py` pour les légendes, `assets/diagrams/` pour les planches, `assets/anim.js` pour les commandes. `src/generate_diagrams.py` contient la géométrie originelle. |
-| Formulaire et réception | `src/contact.py`, `assets/contact.js`, `hostinger/contact.php`, `private/`. Pour une prestation supplémentaire proposée dans le formulaire, mettre aussi à jour `MISSIONS` et `private/missions.php`. |
+| Formulaire et réception | `src/contact.py`, `assets/contact.js`, `hostinger/contact.php`, `private/`. Les options et la liste serveur sont générées depuis les prestations. |
 | Adresse du site, coordonnées, mentions et politique de conservation | `content/site.json`. Les valeurs publiques sont utilisées lors de la construction. |
 | Correspondance URL, intention, titre SEO, H1 et conversion | `docs/seo.csv`, régénéré à la construction. |
+
+Les fichiers `hero-{lg,sm}.webp` et `chantier-{lg,sm}.webp` sont les deux photographies validées pour l’accueil. Les autres pages utilisent notamment `chantier-site-{lg,sm}.webp`. Pour changer la bande démo, modifier l’identifiant du film dans `src/reel.py`, son affiche locale et ses métadonnées vidéo dans `build.py`. Les couches de lecture technique se règlent dans `src/terrain.py` et `assets/terrain.css`. Le ciblage commercial du référencement est détaillé dans `docs/referencement.md`.
 
 Garder les identifiants de bloc lors d’une retouche. Conserver l’archive de départ, enregistrer les changements sous une nouvelle version, reconstruire et comparer le même parcours en aperçu privé avant de remplacer les fichiers d’hébergement. Le dépôt Sites conserve la version publiée pour reprendre le travail ensemble.
 
 ## Préparer le domaine Altigram dans hPanel
 
-La V1 livrée est en mode aperçu. L’offre Hostinger et le domaine final restent à confirmer. Vérifier dans le tableau de bord du **site Altigram** la présence d’un hébergement PHP/HTML personnalisé, du gestionnaire de fichiers, de PHP 8.2 ou ultérieur avec OpenSSL et des paramètres SMTP d’une boîte du domaine. Consulter les paramètres de l’offre pour le couple serveur/port et le mode TLS. Le site ne nécessite aucun processus Node sur Hostinger.
+La V2 livrée est en mode aperçu. L’offre Hostinger et le domaine final restent à confirmer. Vérifier dans le tableau de bord du **site Altigram** la présence d’un hébergement PHP/HTML personnalisé, du gestionnaire de fichiers, de PHP 8.2 ou ultérieur avec OpenSSL et des paramètres SMTP d’une boîte du domaine. Consulter les paramètres de l’offre pour le couple serveur/port et le mode TLS. Le site ne nécessite aucun processus Node sur Hostinger.
 
 Avant tout dépôt, sauvegarder le contenu en place et vérifier le nom du domaine affiché dans hPanel. Dans le gestionnaire de fichiers du site cible, rejoindre le parent de son `public_html`. L’archive Hostinger contient deux répertoires frères.
 
@@ -45,7 +47,7 @@ Avant tout dépôt, sauvegarder le contenu en place et vérifier le nom du domai
 
 ## Configurer et tester la réception
 
-1. Dans `altigram-private/`, copier `config.example.php` en `config.php`. Renseigner l’hôte, le port, le mode `smtps` ou `starttls`, le nom de la boîte, son mot de passe, le destinataire et un secret aléatoire privé d’au moins 32 caractères. Utiliser la boîte authentifiée comme expéditeur. La commande locale `openssl rand -hex 32` peut générer le secret. Laisser ces valeurs sur le serveur.
+1. Dans `altigram-private/`, copier `config.example.php` en `config.php`. Renseigner l’hôte, le port, le mode `smtps` ou `starttls`, le nom de la boîte, son mot de passe, le destinataire prévu `contact@altigram.fr` et un secret aléatoire privé d’au moins 32 caractères. Utiliser la boîte authentifiée comme expéditeur. La commande locale `openssl rand -hex 32` peut générer le secret. Laisser ces valeurs sur le serveur.
 2. Donner au processus PHP le droit d’écrire dans `altigram-private/state/`. Activer `enabled` après validation des paramètres et de la notice de confidentialité. PHPMailer 7.3.0 et sa licence sont déjà inclus. Le serveur contrôle les champs, la longueur, le piège antispam et le nombre d’essais. La réponse du prospect va dans le champ Reply-To.
 3. Depuis la préproduction protégée, vérifier que le formulaire affiche l’envoi direct. Soumettre une demande de devis de test puis une question. Vérifier d’abord la confirmation par le relais, puis **la réception effective** dans la boîte destinataire et les courriers indésirables. Contrôler objet, mission, origine, contenu et adresse de réponse. Noter date et résultat dans le bilan. L’aperçu Sites ne peut valider cette dernière étape.
 

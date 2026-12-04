@@ -1,5 +1,7 @@
 from ui import *
 from diagrams import anim
+from reel import showreel
+from media import thumbnail
 
 def home(services,sectors,config):
     byfield={s['field']:s for s in services}
@@ -12,7 +14,7 @@ def home(services,sectors,config):
     for verb,i,f,desc,first,other,second in features:
         a=mission_url(byfield[f]['id'])
         b=mission_url(byfield[other]['id']) if other else ('/programmes-multisites/' if f=='chantier' else '/experience-internationale/')
-        cards+=f"""<article class="feature" id="besoin-{f}"><a class="feature-img" href="{a}" aria-label="{e(first)}">{picture(f,sizes='(max-width: 700px) 90vw, 25vw')}</a><div class="feature-text"><div class="verb">{icon(i)}<h3><a href="{a}">{verb}</a></h3></div><p>{e(desc)}</p><div class="feature-links">{link(a,first)}{link(b,second)}</div></div></article>"""
+        cards+=f"""<article class="feature" id="besoin-{f}"><a class="feature-img" href="{a}" aria-label="{e(first)}">{thumbnail(f, sizes='(max-width: 700px) 90vw, 25vw')}</a><div class="feature-text"><div class="verb">{icon(i)}<h3><a href="{a}">{verb}</a></h3></div><p>{e(desc)}</p><div class="feature-links">{link(a,first)}{link(b,second)}</div></div></article>"""
     choices=''.join(f'<option value="{e(s["id"])}">{e(s["short"])}</option>' for s in sectors)
     panels=''
     for idx,s in enumerate(sectors):
@@ -24,12 +26,12 @@ def home(services,sectors,config):
 <div class="wrap hero-inner"><div class="hero-copy">{kicker(config['descriptor'])}<h1>Relevés, inspections<br>et prises de vue<br><span>par drone</span><span class="sr"> en Île-de-France</span></h1>
 <p>Mesurez un stock, documentez une toiture, suivez un chantier ou préparez un tournage avec Gérald Ladoul, télépilote depuis 2015.</p>
 <div class="actions">{button(contact_url('/'),'Décrire mon projet')}{link('#besoins','Trouver ma prestation','button on-photo')}</div></div></div>
-<div class="hero-caption"><span class="frame-mark" aria-hidden="true"></span><span>Relevé de carrière<small>Illustration de principe</small></span></div></section>
+<div class="hero-caption"><span class="frame-mark" aria-hidden="true"></span><span>Relevé de carrière</span></div></section>
 <div class="territory"><div class="wrap"><span>{icon('pin')}Saint-Ouen-sur-Seine <i>·</i> Île-de-France</span><span>{icon('camera')}Prise de vue aérienne depuis 2015</span><span>{icon('repeat')}Missions ponctuelles ou récurrentes</span></div></div>
 <section class="section wrap" id="besoins"><div class="section-head"><div>{kicker('Nos prestations')}<h2>Que souhaitez-vous faire&nbsp;?</h2></div>{link('/prestations/','Toutes les prestations','quiet')}</div>
-<div class="features">{cards}</div></section>
+<div class="features">{cards}</div><div class="related-missions" aria-label="Prestations spécialisées">{link('/prestations/releve-lidar-drone-archeologie/','LiDAR et archéologie','quiet')}{link('/prestations/cartographie-multispectrale-agricole/','Cartographie multispectrale','quiet')}{link('/prestations/vues-drone-programme-immobilier-vefa/','Vues par étage pour la VEFA','quiet')}</div></section>
 <section class="sector-chooser" id="votre-secteur"><div class="wrap split"><div>{kicker('Votre secteur')}<h2>À chacun son terrain.</h2><p>Choisissez votre métier pour voir les fichiers que vous pouvez remettre à vos équipes.</p>{link('/secteurs/','Parcourir tous les secteurs','quiet')}</div><div class="chooser-box"><label for="sector-select">Votre métier</label><select id="sector-select">{choices}</select><div aria-live="polite">{panels}</div></div></div></section>
 <section class="wrap section" id="comprendre-le-cubage">{kicker('Sur le terrain')}<h2>Du tas de granulats au tonnage.</h2><p class="section-intro">Suivez la mesure d’un stock, puis changez la masse volumique pour voir son effet sur l’estimation.</p>{anim('cubature','/')}</section>
-<section class="recurring" id="missions-recurrentes"><div class="recurring-img">{picture('chantier')}</div><div class="recurring-text">{kicker('Programmes multi-sites')}<h2>Le même point de vue,<br>au fil des mois.</h2><p>Comparez les stocks ou l’avancement de plusieurs sites à partir de vues reprises selon le même protocole.</p>{link('/programmes-multisites/','Découvrir le suivi récurrent','quiet light')}</div></section>
-<section class="wrap section author" id="gerald-ladoul"><div>{kicker('Le télépilote')}<h2>Gérald Ladoul</h2><p class="lead">Un regard de documentaire, du repérage au dernier plan.</p></div><div><p>Basé à Saint-Ouen-sur-Seine, Gérald réalise des prises de vue aériennes depuis 2015. Il se déplace en France selon le projet et étudie les tournages internationaux avec la production.</p>{link('/experience-internationale/','Découvrir son parcours','quiet')}</div></section>
+<section class="recurring" id="missions-recurrentes"><div class="recurring-img">{picture('accueil-chantier')}</div><div class="recurring-text">{kicker('Programmes multi-sites')}<h2>Le même point de vue,<br>au fil des mois.</h2><p>Comparez les stocks ou l’avancement de plusieurs sites à partir de vues reprises selon le même protocole.</p>{link('/programmes-multisites/','Découvrir le suivi récurrent','quiet light')}</div></section>
+<section class="wrap section author" id="gerald-ladoul"><div>{kicker('Prise de vue aérienne')}<h2>Le regard de Gérald Ladoul.</h2><p class="lead">Du repérage au dernier plan, en France et à l’international.</p><p>Basé à Saint-Ouen-sur-Seine, Gérald filme par drone depuis 2015. Titulaire du CATS et du BAPD et assuré en responsabilité civile professionnelle, il prend en charge les démarches administratives de votre mission.</p><div class="rowlinks">{link('/experience-internationale/','Découvrir son parcours','quiet')}{link('/methode/#cadre-reglementaire','Préparer les autorisations','quiet')}</div></div>{showreel(False)}</section>
 """

@@ -1,17 +1,11 @@
 """Formulaire partagé par Sites et l'export statique. Le serveur annonce le transport."""
 from html import escape
 
-MISSIONS = {
-    "cubature-stock-drone": "Cubature de stocks",
-    "photogrammetrie-drone": "Photogrammétrie et modèle 3D",
-    "inspection-toiture-drone": "Inspection de toiture et façade",
-    "thermographie-drone": "Thermographie aérienne",
-    "suivi-chantier-drone": "Suivi de chantier",
-    "prise-de-vue-aerienne-cinema-documentaire": "Prise de vue cinéma et documentaire",
-    "programme-recurrent": "Programme récurrent",
-    "general": "Projet à préciser",
-}
-
+from pathlib import Path
+import json
+SERVICES=json.loads((Path(__file__).resolve().parents[1]/'content/services.json').read_text(encoding='utf-8'))
+MISSIONS={s['id']:s['short'] for s in SERVICES}
+MISSIONS.update({'programme-recurrent':'Programme récurrent','general':'Projet à préciser'})
 
 def field(name, label, limit, required=False, input_type="text", autocomplete="off", example=""):
     mandate = " required" if required else ""

@@ -21,7 +21,7 @@ def verify(root):
         url='/'+f.parent.relative_to(root).as_posix().strip('.')+'/';url=url.replace('//','/')
         content=f.read_text(encoding='utf-8'); doc=Document();doc.feed(content);pages[url]=doc
         assert 'altigrame' not in content.lower(),url
-        assert len(doc.tags['h1'])==1 and len(doc.tags['title'])==1,url
+        assert len(doc.tags['h1'])==1 and content.partition('</head>')[0].count('<title>')==1,url
         import re
         title=re.search('<title>(.*?)</title>',content)[1];assert title not in titles; titles.add(title)
         meta=next(m['content'] for m in doc.tags['meta'] if m.get('name')=='description');assert meta not in descriptions;descriptions.add(meta)

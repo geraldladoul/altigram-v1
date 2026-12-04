@@ -4,44 +4,58 @@
     "dedicated": true,
     "short": "Carrières et recyclage",
     "h1": "Préparer l’inventaire d’une carrière ou d’une plateforme de recyclage",
-    "title": "Inventaire de stocks pour carrières et recyclage | Altigram",
-    "desc": "Rapprochez chaque tas de granulats de son volume en m³. Préparez un inventaire de carrière, un suivi de terrassement ou une comparaison entre plateformes.",
+    "title": "Cubature de carrière et recyclage en Île-de-France | Altigram",
+    "desc": "Préparez vos inventaires de granulats en Île-de-France. Plan des stocks, volumes en m³ et tonnes estimées avec votre masse volumique, par site et par campagne.",
     "intro": "Granulats, déblais ou matériaux recyclés : pour préparer une clôture d’inventaire, il faut savoir quel tas correspond à quelle ligne du tableau. L’identification se construit avec le responsable de plateforme.",
     "field": "stock",
     "need": "Compter les tas, nommer les matériaux et choisir une date de passage compatible avec l’activité du site. Une base connue ou une convention de calcul documentée permet de relire chaque valeur.",
     "delivery": "Un plan numéroté et un tableau des volumes en m³. Lorsque vous fournissez la masse volumique apparente du matériau en stock, une colonne ajoute les tonnes estimées.",
     "repeat": "À chaque inventaire mensuel ou trimestriel, la même nomenclature permet de lire les variations. Plusieurs plateformes peuvent adopter une trame commune de synthèse.",
-    "services": ["cubature-stock-drone", "photogrammetrie-drone", "suivi-chantier-drone"],
+    "services": [
+      "cubature-stock-drone",
+      "photogrammetrie-drone",
+      "suivi-chantier-drone"
+    ],
     "example": "Exemple illustré. Retrouvez le tas A sur le plan, son volume de 250 m³ et les 400 t estimées avec une masse volumique de 1,6 t/m³."
   },
   {
     "id": "geometres-bureaux-etudes",
     "dedicated": true,
     "short": "Géomètres et bureaux d’études",
-    "h1": "Préparer une acquisition aérienne pour votre étude",
-    "title": "Relevé drone pour géomètres, architectes et bureaux d’études | Altigram",
-    "desc": "Définissez avec Altigram l’emprise, le référentiel, les contrôles et les formats d’un relevé aérien destiné à votre équipe d’étude ou de conception.",
-    "intro": "Géomètre, architecte ou urbaniste, vous savez souvent déjà dans quel logiciel le relevé finira. Partons de votre usage et de vos exigences de contrôle pour définir ensemble l’acquisition et son format de remise.",
+    "h1": "Un relevé drone pour votre cabinet de géomètre ou votre bureau d’études",
+    "title": "Relevé drone pour géomètres et bureaux d’études en Île-de-France | Altigram",
+    "desc": "En Île-de-France, préparez un relevé drone avec votre cabinet ou bureau d’études. Orthophoto, nuage de points LAS/LAZ, contrôles et référentiel convenus.",
+    "intro": "Vous préparez une étude à Paris ou en Île-de-France. Quelle emprise faut-il relever et dans quel logiciel votre équipe travaille-t-elle ? Géomètres, architectes, urbanistes et bureaux d’études définissent avec Altigram le référentiel, les contrôles et les formats de remise.",
     "field": "releve",
     "need": "Fixer l’emprise, le référentiel, les points d’appui disponibles et les vérifications attendues avant de relever le site. Le bornage relève du professionnel compétent.",
     "delivery": "Selon la commande, une orthophoto GeoTIFF pour travailler en plan, un nuage de points LAS ou LAZ pour interroger le relief, ou un modèle texturé OBJ pour examiner les formes.",
     "repeat": "Un second relevé peut reprendre l’emprise, le référentiel et les contrôles convenus pour observer un changement de relief ou documenter une nouvelle phase.",
-    "services": ["photogrammetrie-drone", "cubature-stock-drone", "inspection-toiture-drone"],
+    "services": [
+      "photogrammetrie-drone",
+      "releve-lidar-drone-archeologie",
+      "cubature-stock-drone",
+      "inspection-toiture-drone",
+      "vues-drone-programme-immobilier-vefa",
+      "cartographie-multispectrale-agricole"
+    ],
     "example": "Exemple illustré. Sur une même emprise, l’orthophoto situe le bâtiment par rapport à la chaussée et le modèle 3D fait apparaître le décroché de toiture."
   },
   {
     "id": "assurances-experts",
     "dedicated": true,
     "short": "Assurances et experts",
-    "h1": "Retrouver chaque détail dans un dossier après sinistre",
-    "title": "Dossier photo drone après sinistre pour experts d’assurance | Altigram",
-    "desc": "Demandez des vues de situation, des détails haute résolution et un repérage annoté pour documenter une toiture, une façade ou un ouvrage après sinistre.",
-    "intro": "Quand le dossier est ouvert au cabinet, il faut pouvoir dire où se trouve l’élément photographié. Le repère porté sur le plan relie ce que l’expert voit sur la vue générale à ce qu’il examine dans le détail.",
+    "h1": "Des photos de toiture repérées pour votre expertise après sinistre",
+    "title": "Expertise d’assurance par drone en Île-de-France | Altigram",
+    "desc": "Documentez un sinistre en Île-de-France avec des photos haute résolution, une vue générale et un plan annoté. Chaque détail rejoint le dossier de l’expert.",
+    "intro": "Au cabinet, comment retrouver la tuile endommagée au milieu d’un pan de toiture ? Pour vos dossiers en Île-de-France, Altigram rattache chaque détail à une vue générale et au repère du plan. Vous pouvez transmettre la même référence à l’assuré et à l’entreprise qui intervient.",
     "field": "toiture",
     "need": "Documenter une zone visible difficile d’accès après un sinistre, avec la bonne échelle de détail. Votre lettre de mission ou votre liste de points à observer guide la préparation.",
     "delivery": "Un dossier photo indexé, une vue générale annotée et les détails haute résolution. Le classement peut reprendre les identifiants de votre dossier pour faciliter la transmission à l’expert.",
     "repeat": "Si une seconde visite est prévue, les mêmes repères facilitent le rapprochement des vues avant et après intervention. L’interprétation du sinistre revient à l’expert.",
-    "services": ["inspection-toiture-drone", "thermographie-drone"],
+    "services": [
+      "inspection-toiture-drone",
+      "thermographie-drone"
+    ],
     "example": "Exemple illustré. Le repère T02 renvoie à un pan de toiture sur le plan, à sa vue de situation et au gros plan correspondant dans le dossier joint."
   },
   {
@@ -49,60 +63,78 @@
     "dedicated": true,
     "short": "BTP et gestion immobilière",
     "h1": "Suivre un chantier ou documenter votre patrimoine bâti",
-    "title": "Suivi drone pour le BTP, les bailleurs et les gestionnaires | Altigram",
-    "desc": "Préparez vos réunions avec des vues datées du chantier. Documentez les toitures et façades d’un bâtiment ou organisez un suivi commun à plusieurs sites.",
-    "intro": "Chef de chantier, promoteur, bailleur ou gestionnaire, vous avez besoin d’images qui restent comparables au fil des travaux. Les axes et les dates sont choisis en fonction de vos réunions et des décisions à prendre.",
+    "title": "Suivi de chantier par drone pour le BTP en Île-de-France | Altigram",
+    "desc": "Suivez un chantier en Île-de-France, documentez les toits et façades ou préparez les vraies vues des futurs logements pour la commercialisation en VEFA.",
+    "intro": "Pour la réunion du maître d’ouvrage, vous voulez voir ce qui a changé depuis le dernier passage. Pour une vente en VEFA, vous voulez montrer la vue d’un lot depuis le bon étage. Altigram prépare ces images avec les chantiers, promoteurs et gestionnaires de patrimoine en Île-de-France.",
     "field": "chantier",
     "need": "Situer une zone avant intervention, partager l’avancement avec le maître d’ouvrage ou documenter un désordre visible sur une façade. Chaque besoin appelle une distance et un angle de vue différents.",
-    "delivery": "Pour le chantier, des vues datées d’un même axe et, selon commande, une orthophoto d’avancement ou un panorama 360°. Pour le patrimoine, un dossier de vues générales et de détails repérés.",
+    "delivery": "Au chantier, une série datée prise depuis les mêmes axes. Pour un bâtiment existant, un dossier de détails localisés. En VEFA, des photos prises sur site à la hauteur des futurs logements, reliées à chaque lot sur vos plans.",
     "repeat": "Des passages par jalon, mois ou trimestre constituent une série lisible en réunion. La nomenclature peut être étendue à plusieurs opérations ou bâtiments.",
-    "services": ["suivi-chantier-drone", "inspection-toiture-drone", "photogrammetrie-drone", "cubature-stock-drone"],
+    "services": [
+      "suivi-chantier-drone",
+      "vues-drone-programme-immobilier-vefa",
+      "inspection-toiture-drone",
+      "photogrammetrie-drone",
+      "cubature-stock-drone"
+    ],
     "example": "Exemple illustré. Deux vues du même axe montrent l’avancement d’un ouvrage. Le plan joint situe la zone pour le compte rendu du maître d’ouvrage."
   },
   {
     "id": "energie-industrie",
-    "dedicated": false,
+    "dedicated": true,
     "short": "Énergie et industrie",
-    "h1": "Orienter la maintenance d’un parc ou d’un ouvrage",
-    "title": "Observation par drone pour l’énergie et l’industrie | Altigram",
-    "desc": "Situez une observation visuelle sur une infrastructure ou étudiez le repérage thermique d’un parc photovoltaïque avec votre équipe de maintenance.",
-    "intro": "Photovoltaïque, éolien, installations industrielles et infrastructures : l’utilité d’une image dépend de la capacité du mainteneur à retrouver l’équipement.",
+    "h1": "Repérer les panneaux et ouvrages à contrôler",
+    "title": "Inspection drone énergie et photovoltaïque en Île-de-France | Altigram",
+    "desc": "Localisez les anomalies thermiques apparentes de vos panneaux photovoltaïques en Île-de-France. Plans des rangées, paires visible/infrarouge et conditions relevées.",
+    "intro": "Votre équipe de maintenance doit retourner sur la bonne rangée. En Île-de-France, Altigram étudie avec l’exploitant le repérage thermique des panneaux photovoltaïques ou la documentation visuelle d’une infrastructure. Chaque observation porte l’identifiant de l’équipement.",
     "field": "thermo",
     "need": "Identifier un écart apparent sur un panneau, une zone visible de pale ou un élément d’ouvrage. Le protocole est qualifié avec l’exploitant selon l’équipement, son fonctionnement et l’accès.",
     "delivery": "Un repérage par ouvrage ou par rangée, des vues générales et des détails. La thermographie sur étude associe les images visibles et infrarouges aux conditions d’acquisition.",
     "repeat": "Un classement par équipement facilite une visite de contrôle après intervention ou la préparation du prochain arrêt de maintenance.",
-    "services": ["thermographie-drone", "inspection-toiture-drone"],
+    "services": [
+      "thermographie-drone",
+      "inspection-toiture-drone"
+    ],
     "example": "Exemple illustré. Une vue visible identifie la rangée photovoltaïque et le même repère situe l’écart apparent sur la vue infrarouge."
   },
   {
     "id": "territoires-patrimoine-tourisme",
-    "dedicated": false,
+    "dedicated": true,
     "short": "Collectivités, patrimoine et tourisme",
-    "h1": "Montrer un site et expliquer son évolution",
-    "title": "Drone pour collectivités, patrimoine et tourisme | Altigram",
-    "desc": "Situez un aménagement sur un fond de plan ou préparez les images d’attractivité d’un lieu avec un opérateur issu du documentaire.",
-    "intro": "Une équipe d’urbanisme veut lire un aménagement. Un office de tourisme veut donner envie de découvrir le même lieu. Le choix du cadre et du fichier part de leur usage.",
-    "field": "cinema",
+    "h1": "Documenter un aménagement ou tourner le film de votre territoire",
+    "title": "Drone institutionnel pour collectivités en Île-de-France | Altigram",
+    "desc": "Collectivités et établissements publics en Île-de-France, préparez un film institutionnel, une orthophoto ou une série datée pour présenter un aménagement.",
+    "intro": "Pour une réunion de concertation, le service urbanisme a besoin de situer les travaux. Pour un film institutionnel, votre équipe communication veut faire découvrir le lieu à ceux qui y habitent. Basé à Saint-Ouen-sur-Seine, Altigram prépare le cadrage et la livraison avec vos équipes.",
+    "field": "releve",
     "need": "Représenter un projet dans son environnement, suivre les transformations d’un espace public ou préparer un film de présentation pour un patrimoine ou une destination.",
     "delivery": "Une orthophoto ou des vues comparatives pour les équipes techniques. Pour la communication, une sélection de plans dans le format de diffusion convenu.",
     "repeat": "Les mêmes axes à différents jalons documentent l’évolution d’un site. Des passages saisonniers peuvent enrichir un montage d’attractivité.",
-    "services": ["prise-de-vue-aerienne-cinema-documentaire", "suivi-chantier-drone", "photogrammetrie-drone"],
+    "services": [
+      "prise-de-vue-aerienne-cinema-documentaire",
+      "suivi-chantier-drone",
+      "photogrammetrie-drone",
+      "releve-lidar-drone-archeologie"
+    ],
     "example": "Exemple illustré. Un plan large situe un ouvrage dans son paysage. Un second axe révèle progressivement l’accès pour guider le regard du visiteur."
   },
   {
     "id": "agriculture-environnement",
-    "dedicated": false,
+    "dedicated": true,
     "short": "Agriculture et environnement",
-    "h1": "Observer l’évolution d’une parcelle ou d’un milieu",
-    "title": "Cartographie par drone pour agriculture et environnement | Altigram",
-    "desc": "Étudiez un suivi d’évolution par vues géoréférencées ou photographies comparables. Le capteur, le protocole et le livrable sont fixés avant engagement.",
-    "intro": "Votre parcelle ou votre milieu évolue dans le temps. Précisez l’élément que vous cherchez à suivre afin de convenir du capteur et de la restitution avant tout engagement.",
-    "field": "releve",
-    "need": "Définir l’emprise, les dates d’observation et les changements visibles recherchés, par exemple l’extension d’une zone en eau. Le protocole est étudié avec l’équipe terrain.",
-    "delivery": "Selon étude, une cartographie datée, un fond de plan pour vos observations ou une série de vues par zone. L’interprétation métier s’appuie sur vos données de terrain.",
+    "h1": "Choisir où observer et où prélever sur votre parcelle",
+    "title": "Drone multispectral en agriculture et environnement | Altigram",
+    "desc": "Suivez le couvert végétal et préparez l’étude des sols. Une carte multispectrale, des points de prélèvement et des conditions d’acquisition pour votre agronome.",
+    "intro": "Deux rangs voisins présentent-ils le même développement ? En imagerie multispectrale, le capteur enregistre plusieurs bandes de lumière réfléchie. La carte montre où concentrer une visite. Pour étudier la composition du sol, l’acquisition se prépare sur sol nu avec votre agronome.",
+    "field": "multispectral",
+    "need": "Repérer les différences au sein d’une culture, choisir des zones à échantillonner sur sol nu, ou suivre un milieu à différentes dates. Le choix du capteur et de la saison dépend de la question posée.",
+    "delivery": "Des cartes géoréférencées par bande, une carte des contrastes et, sur étude, des points de prélèvement à retrouver sur le terrain. Des analyses de sol permettent ensuite d’étudier la composition avec votre agronome.",
     "repeat": "Des passages au même stade de suivi et des conditions documentées donnent un contexte à la comparaison des images.",
-    "services": ["photogrammetrie-drone", "prise-de-vue-aerienne-cinema-documentaire"],
-    "example": "Exemple illustré. Deux contours relevés à des dates différentes aident l’équipe à localiser les zones dont l’évolution mérite une visite."
+    "services": [
+      "cartographie-multispectrale-agricole",
+      "photogrammetrie-drone",
+      "prise-de-vue-aerienne-cinema-documentaire"
+    ],
+    "example": "Sur une parcelle cultivée, la carte en fausses couleurs situe un contraste entre plusieurs rangs. L’agronome vérifie le couvert sur place. Pour une question sur le sol, il programme un passage sur sol nu et des prélèvements."
   },
   {
     "id": "productions-agences",
@@ -111,12 +143,14 @@
     "h1": "Trouver votre télépilote pour un tournage",
     "title": "Télépilote pour productions cinéma, documentaire et agences | Altigram",
     "desc": "Du repérage à la remise des rushes, préparez un plan aérien avec Gérald Ladoul en lien avec la réalisation, la direction photo et le montage.",
-    "intro": "Documentaire, fiction ou publicité : quel rôle doit jouer le plan dans votre séquence ? Ce point de départ oriente le repérage, le mouvement et les échanges avec l’équipe image.",
+    "intro": "Quel rôle joue le plan dans votre séquence ? Gérald prépare les axes, la lumière et le raccord avec la réalisation. Les tournages se préparent en France et à l’international selon les règles du lieu.",
     "field": "cinema",
-    "need": "Trouver un axe révélant un lieu, accorder un mouvement au rythme d’un sujet ou intégrer une vue d’ensemble à un découpage existant.",
+    "need": "Trouver un axe révélant un lieu, accorder un mouvement au rythme d’un sujet ou intégrer une vue d’ensemble à un découpage existant. Gérald accompagne les documentaires, films institutionnels, fictions et publicités dans toute la France et à l’international.",
     "delivery": "Rushes organisés ou sélection de plans. Cadence, profil image, cadre 16:9 ou scope et mode de transfert sont arrêtés avec la production.",
     "repeat": "Un axe de repérage peut être repris à plusieurs moments du récit. Un découpage partagé conserve la continuité d’orientation et de lumière.",
-    "services": ["prise-de-vue-aerienne-cinema-documentaire"],
+    "services": [
+      "prise-de-vue-aerienne-cinema-documentaire"
+    ],
     "example": "Exemple illustré. Un premier plan masque le paysage, puis le mouvement dégage l’horizon à l’instant choisi pour le raccord au montage."
   },
   {
@@ -130,8 +164,29 @@
     "field": "chantier",
     "need": "Conserver une vue datée de l’état visible d’un accès, d’une clôture ou d’un équipement et organiser une vérification par vos équipes lorsque la situation évolue.",
     "delivery": "Des vues repérées par zone et par date, avec une sélection comparative pour le gestionnaire. Le périmètre d’observation et les conditions de diffusion sont qualifiés en préparation.",
-    "repeat": "Le service proposé s’organise en passages périodiques. Dock, analyse assistée, LiDAR et opérations à distance figurent dans les perspectives sur étude.",
-    "services": ["suivi-chantier-drone", "inspection-toiture-drone"],
+    "repeat": "Les passages périodiques peuvent suivre les mêmes axes au fil des mois. Station DJI Dock 3, opérations à distance et analyse assistée font l’objet d’une étude de faisabilité distincte.",
+    "services": [
+      "suivi-chantier-drone",
+      "inspection-toiture-drone"
+    ],
     "example": "Exemple illustré. Deux vues datées d’un même équipement permettent au gestionnaire de décrire un changement à son équipe de maintenance."
+  },
+  {
+    "id": "archeologie-patrimoine",
+    "dedicated": true,
+    "short": "Archéologie et patrimoine",
+    "h1": "Lire le relief avant une prospection archéologique",
+    "title": "LiDAR et photogrammétrie pour sites archéologiques | Altigram",
+    "desc": "Préparez une étude de terrain avec un nuage de points, un relief ombré ou un modèle d’ouvrage. Acquisition par drone sur étude avec votre équipe scientifique.",
+    "intro": "Pour un service d’archéologie ou un laboratoire, une levée de terre discrète mérite parfois un examen de terrain. Altigram étudie le relevé laser ou photographique qui permettra à l’équipe scientifique de replacer cette forme dans son contexte.",
+    "field": "lidar",
+    "need": "Préciser l’emprise, la taille des formes recherchées, l’état du couvert et les observations déjà disponibles. Pour un ouvrage visible, des photographies recouvrantes peuvent aussi servir à reconstruire les surfaces.",
+    "delivery": "Selon faisabilité, nuage de points classé, modèle numérique de terrain et ombrages pour examiner le microrelief, ou modèle texturé d’une structure photographiée. Les lacunes et le référentiel accompagnent les fichiers.",
+    "repeat": "Un second passage peut documenter une autre phase de fouille ou comparer des surfaces visibles. La diffusion des coordonnées du site est convenue avec le responsable scientifique.",
+    "services": [
+      "releve-lidar-drone-archeologie",
+      "photogrammetrie-drone"
+    ],
+    "example": "Sur un relief ombré, une coupe permet de lire la forme d’un talus. Les archéologues confrontent cette observation à leurs relevés et choisissent les secteurs à prospecter."
   }
 ]
